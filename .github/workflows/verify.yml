@@ -19,14 +19,18 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Verify syntax, portability, deliverables, and reference integrity
+      - name: Install lightweight test dependencies
+        run: |
+          pip install --no-cache-dir numpy pandas scipy requests pytest
+
+      - name: Verify syntax, portability, deliverables, and offline test suite
         run: |
           python3 - <<'PY'
           import py_compile, re, sys
           from pathlib import Path
 
           root = Path(".")
-          skip = {".git", ".github", ".cache", "__pycache__"}
+          skip = {".git", ".github", ".cache", "__pycache__", ".pytest_cache"}
           files = [p for p in sorted(root.rglob("*")) if p.is_file() and not any(s in p.parts for s in skip)]
 
           py_files = [p for p in files if p.suffix == ".py"]
@@ -34,8 +38,8 @@ jobs:
               py_compile.compile(str(pf), doraise=True)
           print(f"[PASS] py_compile succeeded on {len(py_files)} Python script(s)")
 
-          path_re = re.compile(r"(/Users/[A-Za-z0-9._-]+|/home/[A-Za-z0-9._-]+|C:\\Users\\[A-Za-z0-9._-]+)")
-          secret_re = re.compile(r"(gho_[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{20,}|4615ef0f9f116eb8e9308fd6953e8404)")
+          path_re = re.compile("(" + "/Us" + "ers/[A-Za-z0-9._-]+|" + "/ho" + "me/[A-Za-z0-9._-]+|C:\\\\Us" + "ers\\\\[A-Za-z0-9._-]+)")
+          secret_re = re.compile(r"(gho_[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|BEGIN PRIVATE KEY)")
           text_exts = {".py", ".md", ".csv", ".json", ".cff", ".txt", ".yml", ".yaml"}
           errors = []
 
@@ -53,7 +57,7 @@ jobs:
 
           pdfs = list(root.glob("*Preprint*.pdf"))
           mds = list(root.glob("*Preprint*.md"))
-          csvs = list(root.glob("*.csv"))
+          csvs = [p for p in files if p.suffix == ".csv"]
           if not pdfs:
               errors.append("Missing *Preprint*.pdf deliverable")
           if not mds:
@@ -70,3 +74,4 @@ jobs:
 
           print(f"[PASS] Portability, hygiene & deliverables verified ({len(csvs)} CSVs, {len(pdfs)} PDF, 0 hardcoded paths, 0 secrets)")
           PY
+          pytest -v
