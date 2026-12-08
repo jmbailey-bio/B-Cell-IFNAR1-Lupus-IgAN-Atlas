@@ -1,0 +1,13 @@
+cohort_id,drug,n_total_cases,n_with_valid_dates,pct_with_dates,median_start_to_stop_or_receipt_days,iqr_days,label_note
+BELIMUMAB_SLE_nonLN,BELIMUMAB,5354,827,15.4,169.0,40-812,median start-to-stop/receipt duration (n = 827/5354 with dates)
+ANIFROLUMAB_SLE_nonLN,ANIFROLUMAB,1115,515,46.2,279.0,98-492,median start-to-stop/receipt duration (n = 515/1115 with dates)
+BELIMUMAB_SLE_ALL,BELIMUMAB,5849,907,15.5,166.0,36-784,median start-to-stop/receipt duration (n = 907/5849 with dates)
+ANIFROLUMAB_SLE_ALL,ANIFROLUMAB,1144,518,45.3,275.5,94-491,median start-to-stop/receipt duration (n = 518/1144 with dates)
+BELIMUMAB_LN,BELIMUMAB,495,80,16.2,70.0,26-363,median start-to-stop/receipt duration (n = 80/495 with dates)
+VOCLOSPORIN_LN,VOCLOSPORIN,5424,3990,73.6,412.0,211-764,median start-to-stop/receipt duration (n = 3990/5424 with dates)
+OBINUTUZUMAB_LN_SLE,OBINUTUZUMAB,244,65,26.6,20.0,0-68,median start-to-stop/receipt duration (n = 65/244 with dates)
+OBINUTUZUMAB_LN_ONLY,OBINUTUZUMAB,184,43,23.4,15.0,0-20,median start-to-stop/receipt duration (n = 43/184 with dates)
+SIBEPRENLIMAB_IGAN_EXPLICIT,SIBEPRENLIMAB,642,27,4.2,85.0,53-132,median start-to-stop/receipt duration (n = 27/642 with dates)
+SIBEPRENLIMAB_POSTLAUNCH_ALL,SIBEPRENLIMAB,671,27,4.0,85.0,53-132,median start-to-stop/receipt duration (n = 27/671 with dates)
+ATACICEPT_POSTLAUNCH_ALL,ATACICEPT,1,0,0.0,,,median start-to-stop/receipt duration (n = 0/1 with dates)
+INEBILIZUMAB_AUTOIMMUNE,INEBILIZUMAB,523,186,35.6,205.5,17-688,median start-to-stop/receipt duration (n = 186/523 with dates)

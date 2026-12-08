@@ -1,0 +1,13 @@
+agent,modality_tier,target,mw_da,tpsa_a2,route_dosing,target_interface_bsa_a2,bsa_source_note,cyp3a4_ddi_risk,primary_indication
+Enpatoran,Oral Ro5 small molecule,TLR7/8,320.32,65.94,Oral BID (Phase 2),,No public PDB co-crystal,Low/under clinical study,SLE / CLE
+Hydroxychloroquine,Oral Ro5 small molecule,Endosomal TLR7/9,335.88,48.39,Oral QD,,Lysosomotropic/endosomal,Moderate (CYP2C8/3A4/2D6),SLE
+Iptacopan,Oral Ro5 small molecule,Complement Factor B,422.53,74.79,Oral BID,,Catalytic pocket (prior atlas),Low (CYP2C8),IgAN
+Sparsentan,Oral bRo5 small molecule,ETAR / AT1R,592.76,114.1,Oral QD,,GPCR orthosteric pocket,High (avoid strong CYP3A inhibitors),IgAN
+Tacrolimus,Oral bRo5 macrocycle,Calcineurin / FKBP12,804.03,178.36,Oral BID (TDM),,FKBP12 molecular glue,High (CYP3A4/P-gp),LN
+Voclosporin,Oral bRo5 macrocycle,Calcineurin / CypA,1214.65,278.8,Oral BID (eGFR-titrated),522.5,Direct complex (3ODI copy A/B),High (strong CYP3A4i CI; dose-reduce mod.),LN
+Atacicept (TRUTAKNA),SC TACI-Fc fusion (~73 kDa),BAFF + APRIL,73400.0,,SC weekly,802.97,TACI CRD2-APRIL complex (1XU1),None (proteolytic catabolism),IgAN (2026)
+Belimumab (BENLYSTA),IV/SC IgG1 mAb (~147 kDa),Soluble BAFF,147000.0,,IV q4w / SC weekly,883.13,Direct complex (5Y9J),None (proteolytic catabolism),SLE / LN
+Anifrolumab (SAPHNELO),IV/SC IgG1 mAb (~148 kDa),IFNAR1 SD3,148000.0,,IV q4w / SC weekly,899.28,Proxy IFNAR1 SD3 mAb (8Y31 QX006N),None (proteolytic catabolism),SLE
+Obinutuzumab (GAZYVA),IV Type II IgG1 mAb (~146 kDa),CD20 (2:1 dimer),146100.0,,IV induction + q6m,741.43,Direct cryo-EM complex (6Y97),None (proteolytic catabolism),LN / CLL / FL
+Sibeprenlimab (VOYXACT),SC IgG2 mAb (~146 kDa),APRIL,146000.0,,SC q4w,802.97,Proxy APRIL receptor cleft (1XU1),None (proteolytic catabolism),IgAN (2025/2026)
+Inebilizumab (UPLIZNA),IV afucosylated IgG1 (~149 kDa),CD19,149000.0,,IV q6m,,No public Fab-CD19 PDB,None (proteolytic catabolism),NMOSD / IgG4-RD / gMG

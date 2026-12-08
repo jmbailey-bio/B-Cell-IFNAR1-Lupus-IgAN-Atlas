@@ -1,0 +1,218 @@
+symbol,alias,uniprot_id,protein_length,feature_type,description,start,end
+TNFSF13B,BAFF,Q9Y275,285,Topological domain,Cytoplasmic,1,46
+TNFSF13B,BAFF,Q9Y275,285,Transmembrane,Helical; Signal-anchor for type II membrane protein,47,67
+TNFSF13B,BAFF,Q9Y275,285,Topological domain,Extracellular,68,285
+TNFSF13B,BAFF,Q9Y275,285,Domain,THD,145,284
+TNFSF13B,BAFF,Q9Y275,285,Region,Disordered,114,138
+TNFSF13B,BAFF,Q9Y275,285,Glycosylation,N-linked (GlcNAc...) asparagine,124,124
+TNFSF13B,BAFF,Q9Y275,285,Glycosylation,N-linked (GlcNAc...) (high mannose) asparagine,242,242
+TNFSF13B,BAFF,Q9Y275,285,Disulfide bond,,232,245
+TNFSF13,APRIL,O75888,250,Domain,THD,116,250
+TNFSF13,APRIL,O75888,250,Region,Disordered,61,82
+TNFSF13,APRIL,O75888,250,Region,Disordered,89,108
+TNFSF13,APRIL,O75888,250,Glycosylation,N-linked (GlcNAc...) asparagine,124,124
+TNFSF13,APRIL,O75888,250,Disulfide bond,,196,211
+TNFRSF13C,BAFFR,Q96RJ3,184,Topological domain,Extracellular,1,78
+TNFRSF13C,BAFFR,Q96RJ3,184,Transmembrane,Helical; Signal-anchor for type III membrane protein,79,99
+TNFRSF13C,BAFFR,Q96RJ3,184,Topological domain,Cytoplasmic,100,184
+TNFRSF13C,BAFFR,Q96RJ3,184,Repeat,TNFR-Cys; truncated,18,35
+TNFRSF13C,BAFFR,Q96RJ3,184,Region,Essential for TNFSF13B/TALL1/BAFF/BLyS binding,26,31
+TNFRSF13C,BAFFR,Q96RJ3,184,Region,Disordered,43,62
+TNFRSF13C,BAFFR,Q96RJ3,184,Region,Disordered,107,184
+TNFRSF13C,BAFFR,Q96RJ3,184,Disulfide bond,,19,32
+TNFRSF13C,BAFFR,Q96RJ3,184,Disulfide bond,,24,35
+TNFRSF13B,TACI,O14836,293,Topological domain,Extracellular,1,165
+TNFRSF13B,TACI,O14836,293,Transmembrane,Helical; Signal-anchor for type III membrane protein,166,186
+TNFRSF13B,TACI,O14836,293,Topological domain,Cytoplasmic,187,293
+TNFRSF13B,TACI,O14836,293,Repeat,TNFR-Cys 1,33,67
+TNFRSF13B,TACI,O14836,293,Repeat,TNFR-Cys 2,70,104
+TNFRSF13B,TACI,O14836,293,Region,Disordered,115,146
+TNFRSF13B,TACI,O14836,293,Region,Disordered,192,226
+TNFRSF13B,TACI,O14836,293,Glycosylation,N-linked (GlcNAc...) asparagine,128,128
+TNFRSF13B,TACI,O14836,293,Disulfide bond,,34,47
+TNFRSF13B,TACI,O14836,293,Disulfide bond,,50,62
+TNFRSF13B,TACI,O14836,293,Disulfide bond,,54,66
+TNFRSF13B,TACI,O14836,293,Disulfide bond,,71,86
+TNFRSF13B,TACI,O14836,293,Disulfide bond,,89,100
+TNFRSF13B,TACI,O14836,293,Disulfide bond,,93,104
+TNFRSF17,BCMA,Q02223,184,Topological domain,Extracellular,1,54
+TNFRSF17,BCMA,Q02223,184,Transmembrane,Helical; Signal-anchor for type III membrane protein,55,77
+TNFRSF17,BCMA,Q02223,184,Topological domain,Cytoplasmic,78,184
+TNFRSF17,BCMA,Q02223,184,Repeat,TNFR-Cys,7,41
+TNFRSF17,BCMA,Q02223,184,Disulfide bond,,8,21
+TNFRSF17,BCMA,Q02223,184,Disulfide bond,,24,37
+TNFRSF17,BCMA,Q02223,184,Disulfide bond,,28,41
+IFNAR1,IFNAR1,P17181,557,Signal,,1,27
+IFNAR1,IFNAR1,P17181,557,Topological domain,Extracellular,28,436
+IFNAR1,IFNAR1,P17181,557,Transmembrane,Helical,437,457
+IFNAR1,IFNAR1,P17181,557,Topological domain,Cytoplasmic,458,557
+IFNAR1,IFNAR1,P17181,557,Domain,Fibronectin type-III 1,32,126
+IFNAR1,IFNAR1,P17181,557,Domain,Fibronectin type-III 2,127,227
+IFNAR1,IFNAR1,P17181,557,Domain,Fibronectin type-III 3,231,329
+IFNAR1,IFNAR1,P17181,557,Domain,Fibronectin type-III 4,331,432
+IFNAR1,IFNAR1,P17181,557,Region,Important for interaction with TYK2,491,500
+IFNAR1,IFNAR1,P17181,557,Region,Disordered,516,557
+IFNAR1,IFNAR1,P17181,557,Glycosylation,N-linked (GlcNAc...) asparagine,50,50
+IFNAR1,IFNAR1,P17181,557,Glycosylation,N-linked (GlcNAc...) asparagine,58,58
+IFNAR1,IFNAR1,P17181,557,Glycosylation,N-linked (GlcNAc...) asparagine,81,81
+IFNAR1,IFNAR1,P17181,557,Glycosylation,N-linked (GlcNAc...) asparagine,88,88
+IFNAR1,IFNAR1,P17181,557,Glycosylation,N-linked (GlcNAc...) asparagine,110,110
+IFNAR1,IFNAR1,P17181,557,Glycosylation,N-linked (GlcNAc...) asparagine,172,172
+IFNAR1,IFNAR1,P17181,557,Glycosylation,N-linked (GlcNAc...) asparagine,254,254
+IFNAR1,IFNAR1,P17181,557,Glycosylation,N-linked (GlcNAc...) asparagine,313,313
+IFNAR1,IFNAR1,P17181,557,Glycosylation,N-linked (GlcNAc...) asparagine,314,314
+IFNAR1,IFNAR1,P17181,557,Glycosylation,N-linked (GlcNAc...) asparagine,376,376
+IFNAR1,IFNAR1,P17181,557,Glycosylation,N-linked (GlcNAc...) asparagine,416,416
+IFNAR1,IFNAR1,P17181,557,Glycosylation,N-linked (GlcNAc...) asparagine,433,433
+IFNAR1,IFNAR1,P17181,557,Disulfide bond,,79,87
+IFNAR1,IFNAR1,P17181,557,Disulfide bond,,199,220
+IFNAR1,IFNAR1,P17181,557,Disulfide bond,,283,291
+IFNAR1,IFNAR1,P17181,557,Disulfide bond,,403,426
+MS4A1,CD20,P11836,297,Topological domain,Cytoplasmic,1,56
+MS4A1,CD20,P11836,297,Transmembrane,Helical,57,78
+MS4A1,CD20,P11836,297,Topological domain,Extracellular,79,84
+MS4A1,CD20,P11836,297,Transmembrane,Helical,85,105
+MS4A1,CD20,P11836,297,Topological domain,Cytoplasmic,106,120
+MS4A1,CD20,P11836,297,Transmembrane,Helical,121,141
+MS4A1,CD20,P11836,297,Topological domain,Extracellular,142,188
+MS4A1,CD20,P11836,297,Transmembrane,Helical,189,209
+MS4A1,CD20,P11836,297,Topological domain,Cytoplasmic,210,297
+MS4A1,CD20,P11836,297,Region,Epitope 1,74,80
+MS4A1,CD20,P11836,297,Region,Epitope 2,146,160
+MS4A1,CD20,P11836,297,Region,"Epitope 3 (recognized by antibodies, including Rituximab)",168,175
+MS4A1,CD20,P11836,297,Region,Disordered,247,297
+MS4A1,CD20,P11836,297,Disulfide bond,,167,183
+CD19,CD19,P15391,556,Signal,,1,19
+CD19,CD19,P15391,556,Topological domain,Extracellular,20,291
+CD19,CD19,P15391,556,Transmembrane,Helical,292,313
+CD19,CD19,P15391,556,Topological domain,Cytoplasmic,314,556
+CD19,CD19,P15391,556,Domain,Ig-like C2-type 1,20,113
+CD19,CD19,P15391,556,Domain,Ig-like C2-type 2,176,277
+CD19,CD19,P15391,556,Region,Disordered,329,355
+CD19,CD19,P15391,556,Region,Disordered,372,497
+CD19,CD19,P15391,556,Region,Disordered,513,556
+CD19,CD19,P15391,556,Glycosylation,N-linked (GlcNAc...) asparagine,86,86
+CD19,CD19,P15391,556,Glycosylation,N-linked (GlcNAc...) asparagine,125,125
+CD19,CD19,P15391,556,Glycosylation,N-linked (GlcNAc...) asparagine,138,138
+CD19,CD19,P15391,556,Glycosylation,N-linked (GlcNAc...) asparagine,181,181
+CD19,CD19,P15391,556,Glycosylation,N-linked (GlcNAc...) asparagine,265,265
+CD19,CD19,P15391,556,Disulfide bond,,38,261
+CD19,CD19,P15391,556,Disulfide bond,,97,200
+CD19,CD19,P15391,556,Disulfide bond,,134,173
+PPP3CA,CalcineurinA,Q08209,521,Region,Catalytic,56,340
+PPP3CA,CalcineurinA,Q08209,521,Region,Interaction with PxIxIF motif in substrate,327,336
+PPP3CA,CalcineurinA,Q08209,521,Region,Calcineurin B binding,341,369
+PPP3CA,CalcineurinA,Q08209,521,Region,Calmodulin-binding,392,406
+PPP3CA,CalcineurinA,Q08209,521,Region,Autoinhibitory segment,407,414
+PPP3CA,CalcineurinA,Q08209,521,Region,Autoinhibitory domain,465,487
+PPP3CA,CalcineurinA,Q08209,521,Region,Disordered,475,521
+PPP3CA,CalcineurinA,Q08209,521,Active site,Proton donor,151,151
+PPP3CA,CalcineurinA,Q08209,521,Binding site,,90,90
+PPP3CA,CalcineurinA,Q08209,521,Binding site,,92,92
+PPP3CA,CalcineurinA,Q08209,521,Binding site,,118,118
+PPP3CA,CalcineurinA,Q08209,521,Binding site,,118,118
+PPP3CA,CalcineurinA,Q08209,521,Binding site,,150,150
+PPP3CA,CalcineurinA,Q08209,521,Binding site,,199,199
+PPP3CA,CalcineurinA,Q08209,521,Binding site,,281,281
+TLR7,TLR7,Q9NYK1,1049,Signal,,1,26
+TLR7,TLR7,Q9NYK1,1049,Topological domain,Extracellular,27,839
+TLR7,TLR7,Q9NYK1,1049,Transmembrane,Helical,840,860
+TLR7,TLR7,Q9NYK1,1049,Topological domain,Cytoplasmic,861,1049
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 1,43,64
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 2,65,87
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 3,110,126
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 4,127,149
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 5,151,170
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 6,171,195
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 7,203,226
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 8,228,247
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 9,248,275
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 10,289,312
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 11,314,337
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 12,339,368
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 13,369,392
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 14,396,419
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 15,421,443
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 16,492,515
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 17,516,540
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 18,541,564
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 19,566,588
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 20,595,618
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 21,619,644
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 22,649,672
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 23,674,697
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 24,698,721
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 25,723,745
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 26,746,769
+TLR7,TLR7,Q9NYK1,1049,Repeat,LRR 27,772,795
+TLR7,TLR7,Q9NYK1,1049,Domain,TIR,889,1033
+TLR7,TLR7,Q9NYK1,1049,Glycosylation,N-linked (GlcNAc...) asparagine,66,66
+TLR7,TLR7,Q9NYK1,1049,Glycosylation,N-linked (GlcNAc...) asparagine,69,69
+TLR7,TLR7,Q9NYK1,1049,Glycosylation,N-linked (GlcNAc...) asparagine,167,167
+TLR7,TLR7,Q9NYK1,1049,Glycosylation,N-linked (GlcNAc...) asparagine,202,202
+TLR7,TLR7,Q9NYK1,1049,Glycosylation,N-linked (GlcNAc...) asparagine,215,215
+TLR7,TLR7,Q9NYK1,1049,Glycosylation,N-linked (GlcNAc...) asparagine,361,361
+TLR7,TLR7,Q9NYK1,1049,Glycosylation,N-linked (GlcNAc...) asparagine,413,413
+TLR7,TLR7,Q9NYK1,1049,Glycosylation,N-linked (GlcNAc...) asparagine,488,488
+TLR7,TLR7,Q9NYK1,1049,Glycosylation,N-linked (GlcNAc...) asparagine,523,523
+TLR7,TLR7,Q9NYK1,1049,Glycosylation,N-linked (GlcNAc...) asparagine,534,534
+TLR7,TLR7,Q9NYK1,1049,Glycosylation,N-linked (GlcNAc...) asparagine,590,590
+TLR7,TLR7,Q9NYK1,1049,Glycosylation,N-linked (GlcNAc...) asparagine,679,679
+TLR7,TLR7,Q9NYK1,1049,Glycosylation,N-linked (GlcNAc...) asparagine,720,720
+TLR7,TLR7,Q9NYK1,1049,Glycosylation,N-linked (GlcNAc...) asparagine,799,799
+TLR8,TLR8,Q9NR97,1041,Signal,,1,26
+TLR8,TLR8,Q9NR97,1041,Topological domain,Extracellular,27,827
+TLR8,TLR8,Q9NR97,1041,Transmembrane,Helical,828,848
+TLR8,TLR8,Q9NR97,1041,Topological domain,Cytoplasmic,849,1041
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 1,126,147
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 2,148,168
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 3,171,193
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 4,202,223
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 5,224,244
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 6,247,268
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 7,288,309
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 8,312,334
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 9,338,360
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 10,368,389
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 11,395,416
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 12,419,440
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 13,482,503
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 14,506,527
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 15,531,551
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 16,555,577
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 17,585,606
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 18,609,630
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 19,640,661
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 20,665,685
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 21,689,710
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 22,713,734
+TLR8,TLR8,Q9NR97,1041,Repeat,LRR 23,737,758
+TLR8,TLR8,Q9NR97,1041,Domain,LRRCT,772,824
+TLR8,TLR8,Q9NR97,1041,Domain,TIR,878,1022
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,29,29
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,42,42
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,80,80
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,88,88
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,115,115
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,160,160
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,247,247
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,285,285
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,293,293
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,358,358
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,362,362
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,395,395
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,416,416
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,443,443
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,511,511
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,546,546
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,582,582
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,590,590
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,640,640
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,680,680
+TLR8,TLR8,Q9NR97,1041,Glycosylation,N-linked (GlcNAc...) asparagine,752,752
+TLR8,TLR8,Q9NR97,1041,Disulfide bond,,36,49
+TLR8,TLR8,Q9NR97,1041,Disulfide bond,,181,187
+TLR8,TLR8,Q9NR97,1041,Disulfide bond,,257,270
+TLR8,TLR8,Q9NR97,1041,Disulfide bond,,260,267
+TLR8,TLR8,Q9NR97,1041,Disulfide bond,,479,509
+TLR8,TLR8,Q9NR97,1041,Disulfide bond,,776,803

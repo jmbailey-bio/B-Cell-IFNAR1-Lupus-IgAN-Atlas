@@ -1,0 +1,403 @@
+{
+  "quarters": [
+    "2024Q3",
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+  ],
+  "n_quarters": 9,
+  "raw_demo_rows": 3674893,
+  "official_delete_ids": 45569,
+  "deleted_demo_rows_excluded": 17400,
+  "unique_global_cases": 3223606,
+  "superseded_rows_removed": 433887,
+  "focal_deduped_cases_total": 23880,
+  "disjoint_contrasts": {
+    "SLE_nonLN_Anifrolumab_vs_Belimumab": {
+      "drug_a": "ANIFROLUMAB",
+      "n_a": 1059,
+      "drug_entry_n_a": 1047,
+      "dual_excluded_a": 82,
+      "onc_excluded_a": 2,
+      "drug_b": "BELIMUMAB",
+      "n_b": 5317,
+      "drug_entry_n_b": 5276,
+      "dual_excluded_b": 57,
+      "onc_excluded_b": 11
+    },
+    "SLE_ALL_Anifrolumab_vs_Belimumab": {
+      "drug_a": "ANIFROLUMAB",
+      "n_a": 1075,
+      "drug_entry_n_a": 1061,
+      "dual_excluded_a": 82,
+      "onc_excluded_a": 2,
+      "drug_b": "BELIMUMAB",
+      "n_b": 5798,
+      "drug_entry_n_b": 5716,
+      "dual_excluded_b": 57,
+      "onc_excluded_b": 11
+    },
+    "LN_Voclosporin_vs_Belimumab": {
+      "drug_a": "VOCLOSPORIN",
+      "n_a": 5275,
+      "drug_entry_n_a": 5272,
+      "dual_excluded_a": 167,
+      "onc_excluded_a": 0,
+      "drug_b": "BELIMUMAB",
+      "n_b": 428,
+      "drug_entry_n_b": 402,
+      "dual_excluded_b": 81,
+      "onc_excluded_b": 11
+    },
+    "LN_ONLY_Obinutuzumab_vs_Belimumab": {
+      "drug_a": "OBINUTUZUMAB",
+      "n_a": 167,
+      "drug_entry_n_a": 158,
+      "dual_excluded_a": 25,
+      "onc_excluded_a": 3431,
+      "drug_b": "BELIMUMAB",
+      "n_b": 490,
+      "drug_entry_n_b": 422,
+      "dual_excluded_b": 7,
+      "onc_excluded_b": 11
+    },
+    "LN_SLE_Obinutuzumab_vs_Belimumab": {
+      "drug_a": "OBINUTUZUMAB",
+      "n_a": 222,
+      "drug_entry_n_a": 210,
+      "dual_excluded_a": 25,
+      "onc_excluded_a": 3431,
+      "drug_b": "BELIMUMAB",
+      "n_b": 5843,
+      "drug_entry_n_b": 5760,
+      "dual_excluded_b": 7,
+      "onc_excluded_b": 11
+    },
+    "LN_ONLY_Obinutuzumab_vs_Voclosporin": {
+      "drug_a": "OBINUTUZUMAB",
+      "n_a": 172,
+      "drug_entry_n_a": 165,
+      "dual_excluded_a": 14,
+      "onc_excluded_a": 3432,
+      "drug_b": "VOCLOSPORIN",
+      "n_b": 5414,
+      "drug_entry_n_b": 5411,
+      "dual_excluded_b": 10,
+      "onc_excluded_b": 0
+    },
+    "LN_SLE_Obinutuzumab_vs_Voclosporin": {
+      "drug_a": "OBINUTUZUMAB",
+      "n_a": 231,
+      "drug_entry_n_a": 219,
+      "dual_excluded_a": 14,
+      "onc_excluded_a": 3432,
+      "drug_b": "VOCLOSPORIN",
+      "n_b": 5615,
+      "drug_entry_n_b": 5612,
+      "dual_excluded_b": 10,
+      "onc_excluded_b": 0
+    }
+  },
+  "echo_clusters_detected": 160,
+  "total_excess_echo_cases": 216,
+  "distinct_echo_signatures_total": 55,
+  "distinct_dropped_echo_caseids_total": 71,
+  "obinutuzumab_cohort_pt_audit": {
+    "pooled_ln_sle_standalone": {
+      "n_cases": 244,
+      "agranulocytosis": 19,
+      "neutropenia": 10,
+      "febrile_neutropenia": 2,
+      "off_label_use": 86,
+      "infusion_related_reaction": 10,
+      "pneumonia": 10
+    },
+    "pure_ln_standalone": {
+      "n_cases": 184,
+      "agranulocytosis": 13,
+      "neutropenia": 8,
+      "febrile_neutropenia": 2,
+      "off_label_use": 47,
+      "infusion_related_reaction": 8,
+      "pneumonia": 6
+    },
+    "pure_ln_disjoint_vs_belimumab": {
+      "n_cases": 167,
+      "agranulocytosis": 13,
+      "neutropenia": 7,
+      "febrile_neutropenia": 2,
+      "off_label_use": 44,
+      "infusion_related_reaction": 8,
+      "pneumonia": 6
+    },
+    "pure_ln_disjoint_vs_voclosporin": {
+      "n_cases": 172,
+      "agranulocytosis": 13,
+      "neutropenia": 5,
+      "febrile_neutropenia": 2,
+      "off_label_use": 45,
+      "infusion_related_reaction": 8,
+      "pneumonia": 4
+    }
+  },
+  "sibeprenlimab_top_pts": [
+    {
+      "pt": "INJECTION SITE PAIN",
+      "count": 100
+    },
+    {
+      "pt": "INJECTION SITE SWELLING",
+      "count": 75
+    },
+    {
+      "pt": "FATIGUE",
+      "count": 66
+    },
+    {
+      "pt": "INJECTION SITE ERYTHEMA",
+      "count": 51
+    },
+    {
+      "pt": "INJECTION SITE PRURITUS",
+      "count": 47
+    },
+    {
+      "pt": "NASOPHARYNGITIS",
+      "count": 43
+    },
+    {
+      "pt": "INJECTION SITE BRUISING",
+      "count": 32
+    },
+    {
+      "pt": "COUGH",
+      "count": 31
+    },
+    {
+      "pt": "NAUSEA",
+      "count": 31
+    },
+    {
+      "pt": "DIZZINESS",
+      "count": 27
+    },
+    {
+      "pt": "HEADACHE",
+      "count": 24
+    },
+    {
+      "pt": "UNDERDOSE",
+      "count": 23
+    },
+    {
+      "pt": "DIARRHOEA",
+      "count": 22
+    },
+    {
+      "pt": "ILLNESS",
+      "count": 22
+    },
+    {
+      "pt": "UPPER RESPIRATORY TRACT INFECTION",
+      "count": 22
+    }
+  ],
+  "atacicept_top_pts": [
+    {
+      "pt": "BEDRIDDEN",
+      "count": 1
+    },
+    {
+      "pt": "BURNING SENSATION",
+      "count": 1
+    },
+    {
+      "pt": "DIARRHOEA",
+      "count": 1
+    },
+    {
+      "pt": "ILLNESS",
+      "count": 1
+    },
+    {
+      "pt": "INFLAMMATION",
+      "count": 1
+    },
+    {
+      "pt": "INFLUENZA LIKE ILLNESS",
+      "count": 1
+    },
+    {
+      "pt": "LABORATORY TEST ABNORMAL",
+      "count": 1
+    },
+    {
+      "pt": "NAUSEA",
+      "count": 1
+    },
+    {
+      "pt": "PAIN",
+      "count": 1
+    },
+    {
+      "pt": "PETECHIAE",
+      "count": 1
+    },
+    {
+      "pt": "RASH",
+      "count": 1
+    },
+    {
+      "pt": "RENAL IMPAIRMENT",
+      "count": 1
+    },
+    {
+      "pt": "SCAR",
+      "count": 1
+    },
+    {
+      "pt": "STEROID WITHDRAWAL SYNDROME",
+      "count": 1
+    },
+    {
+      "pt": "WEIGHT INCREASED",
+      "count": 1
+    }
+  ],
+  "obinutuzumab_ln_sle_top_pts": [
+    {
+      "pt": "OFF LABEL USE",
+      "count": 86
+    },
+    {
+      "pt": "NO ADVERSE EVENT",
+      "count": 33
+    },
+    {
+      "pt": "LUPUS NEPHRITIS",
+      "count": 24
+    },
+    {
+      "pt": "AGRANULOCYTOSIS",
+      "count": 19
+    },
+    {
+      "pt": "PYREXIA",
+      "count": 17
+    },
+    {
+      "pt": "CHEST PAIN",
+      "count": 13
+    },
+    {
+      "pt": "RASH",
+      "count": 12
+    },
+    {
+      "pt": "BLOOD ALBUMIN DECREASED",
+      "count": 10
+    },
+    {
+      "pt": "INFUSION RELATED REACTION",
+      "count": 10
+    },
+    {
+      "pt": "NEUTROPENIA",
+      "count": 10
+    },
+    {
+      "pt": "PNEUMONIA",
+      "count": 10
+    },
+    {
+      "pt": "ALOPECIA",
+      "count": 9
+    },
+    {
+      "pt": "RENAL DISORDER",
+      "count": 9
+    },
+    {
+      "pt": "JOINT SWELLING",
+      "count": 8
+    },
+    {
+      "pt": "NAUSEA",
+      "count": 8
+    }
+  ],
+  "obinutuzumab_ln_only_top_pts": [
+    {
+      "pt": "OFF LABEL USE",
+      "count": 47
+    },
+    {
+      "pt": "LUPUS NEPHRITIS",
+      "count": 19
+    },
+    {
+      "pt": "NO ADVERSE EVENT",
+      "count": 19
+    },
+    {
+      "pt": "PYREXIA",
+      "count": 16
+    },
+    {
+      "pt": "AGRANULOCYTOSIS",
+      "count": 13
+    },
+    {
+      "pt": "CHEST PAIN",
+      "count": 12
+    },
+    {
+      "pt": "RASH",
+      "count": 12
+    },
+    {
+      "pt": "BLOOD ALBUMIN DECREASED",
+      "count": 10
+    },
+    {
+      "pt": "ALOPECIA",
+      "count": 9
+    },
+    {
+      "pt": "INFUSION RELATED REACTION",
+      "count": 8
+    },
+    {
+      "pt": "NEUTROPENIA",
+      "count": 8
+    },
+    {
+      "pt": "BLOOD CREATININE DECREASED",
+      "count": 7
+    },
+    {
+      "pt": "BLOOD PRESSURE DIASTOLIC INCREASED",
+      "count": 7
+    },
+    {
+      "pt": "JOINT SWELLING",
+      "count": 7
+    },
+    {
+      "pt": "LYMPHADENOPATHY",
+      "count": 7
+    }
+  ],
+  "intrinsic_codrug_bg_totals": {
+    "CYP3A4_INHIBITOR": 95926,
+    "LEVOTHYROXINE_NEGCTRL": 79837,
+    "MMF_MYCOPHENOLATE": 43766,
+    "SYSTEMIC_STEROID": 233471,
+    "VITAMIN_D_NEGCTRL": 119380
+  }
+}

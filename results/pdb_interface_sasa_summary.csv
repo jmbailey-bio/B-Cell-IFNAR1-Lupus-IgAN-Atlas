@@ -1,0 +1,16 @@
+interface_id,pdb_id,family,description,group_a,group_b,bsa_no_glycan_a2,bsa_with_glycan_a2,delta_bsa_glycan_a2,bsa_side_a_a2,bsa_side_b_a2,n_iface_res_a,n_iface_res_b,n_iface_glycans,mean_iface_bfactor,note
+8ZUJ_BAFF_BAFFR,8ZUJ,BAFF/APRIL,"BAFF trimer (D,E,F) vs BAFFR (A)","D,E,F",A,493.47,493.47,0.0,469.01,517.93,15,11,0,61.2,
+8ZUJ_BAFF_Pentagon_Flap,8ZUJ,BAFF/APRIL,"BAFF trimer 1 (D,E,F) vs adjacent BAFF trimer 2 (J,K,L) flap","D,E,F","J,K,L",869.57,869.57,0.0,874.32,864.81,27,26,0,35.0,
+8ZUK_TRAF3_BAFFR,8ZUK,BAFF/APRIL,"TRAF3 trimer (A,B,C) vs BAFFR cytoplasmic tail (D)","A,B,C",D,931.78,931.78,0.0,865.26,998.31,39,17,0,87.2,
+5Y9J_BAFF_Belimumab,5Y9J,BAFF/APRIL,"Human BAFF (A) vs Belimumab Fab (H,L)",A,"H,L",883.13,883.13,0.0,895.43,870.83,24,25,0,37.6,
+1XU1_APRIL_TACI,1XU1,BAFF/APRIL,"APRIL trimer (A,B,D) vs human TACI CRD2 (R)","A,B,D",R,802.97,802.97,0.0,731.45,874.5,27,18,0,17.1,
+1XU2_APRIL_BCMA,1XU2,BAFF/APRIL,"APRIL trimer (A,B,D) vs human BCMA CRD (R)","A,B,D",R,769.94,769.94,0.0,716.26,823.63,25,20,0,30.8,
+4ZCH_APRIL_vs_BAFF12,4ZCH,BAFF/APRIL,Heterotrimer APRIL (A:7-142) vs BAFF1+BAFF2 (A:148-444),A:7-142,A:148-444,1725.48,1725.48,0.0,1730.18,1720.79,43,47,0,40.0,
+8Y31_IFNAR1_QX006N,8Y31,IFNAR1,"Human IFNAR1 SD3 (E) vs anti-IFNAR1 QX006N Fab (A,B)",E,"A,B",899.28,899.28,0.0,888.86,909.7,24,29,0,53.1,
+3SE3_IFNAR1_IFNa2b,3SE3,IFNAR1,Human IFNAR1 (A) vs IFNalpha2b (B),A,B,981.4,981.4,0.0,1013.12,949.68,26,28,0,146.9,
+3SE3_IFNAR2_IFNa2b,3SE3,IFNAR1,Human IFNAR2 (C) vs IFNalpha2b (B),C,B,861.48,861.48,0.0,889.68,833.28,23,24,0,144.6,
+6Y97_CD20_Obinutuzumab,6Y97,CD20,"CD20 homodimer (A,B) vs Type II Obinutuzumab Fab (H,L)","A,B","H,L",741.43,741.43,0.0,780.51,702.36,20,25,0,87.6,
+6VJA_CD20_Rituximab_Fab1,6VJA,CD20,"CD20 homodimer (C,D) vs Type I Rituximab Fab-1 (H,L)","C,D","H,L",657.55,657.55,0.0,696.6,618.51,21,27,0,98.4,
+6VJA_CD20_Rituximab_Fab2,6VJA,CD20,"CD20 homodimer (C,D) vs Type I Rituximab Fab-2 (I,M)","C,D","I,M",655.36,655.36,0.0,688.27,622.44,21,27,0,98.1,
+3ODI_CypA_Voclosporin_E,3ODI,Calcineurin/CypA,Cyclophilin A (A) vs Voclosporin E-ISA247 (B),A,B,522.5,522.5,0.0,485.58,559.43,19,9,0,32.9,10-copy ASU mean=497.7 +/- 17.9 A^2
+3ODL_CypA_Voclosporin_Z,3ODL,Calcineurin/CypA,Cyclophilin A (A) vs Voclosporin Z-ISA247 (B),A,B,478.47,478.47,0.0,440.63,516.3,19,8,0,21.6,10-copy ASU mean=491.2 +/- 17.3 A^2

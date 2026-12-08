@@ -1,0 +1,14 @@
+pdb_id,family,method,resolution_a,release_date,pmid,crystallization_ph,engineered_mutations,n_chains,uniprot_accessions,covalent_glycan_residues,internal_missing_residues,assembly_and_construct_note
+8ZUJ,BAFF/APRIL,ELECTRON MICROSCOPY,2.58,2025-06-11,40593711,N/A (cryo-EM),None reported,30,Q96RJ3; Q9Y275,0,0,Pentagonal 15:15 BAFF-BAFFR ectodomain signaling cluster (5 BAFF trimers x 3 BAFFR)
+8ZUK,BAFF/APRIL,ELECTRON MICROSCOPY,2.83,2025-06-11,40593711,N/A (cryo-EM),None reported,42,Q13114; Q96RJ3,0,0,TRAF3-bound flat hexagonal BAFF-BAFFR-TRAF3 signaling cluster (intracellular BAFFR tail 160-176 bound to TRAF3 trimers)
+5Y9J,BAFF/APRIL,X-RAY DIFFRACTION,2.05,2018-02-21,29572471,8.5,None reported,3,Q9Y275,0,5,Clinical anti-BAFF belimumab Fab bound to soluble human BAFF monomer (asymmetric unit; biological trimer by symmetry)
+1XU1,BAFF/APRIL,X-RAY DIFFRACTION,1.9,2004-11-09,15542592,7.5,None reported,6,O14836; Q9D777,0,0,Murine APRIL homotrimer (Q9D777) bound to human TACI CRD2 (O14836; Atacicept/Povetacicept receptor)
+1XU2,BAFF/APRIL,X-RAY DIFFRACTION,2.35,2004-11-09,15542592,5.0,None reported,6,Q02223; Q9D777,0,0,Murine APRIL homotrimer (Q9D777) bound to human BCMA CRD (Q02223)
+4ZCH,BAFF/APRIL,X-RAY DIFFRACTION,2.43,2015-05-13,25953898,8.5,None reported,2,O75888; Q9Y275,0,35,Single-chain human APRIL-BAFF-BAFF heterotrimer (1 APRIL + 2 BAFF subunits; auth spans derived from mmCIF sequence scheme)
+8Y31,IFNAR1,X-RAY DIFFRACTION,2.68,2024-12-04,38649079,Unreported (X-ray),None reported,6,P17181,0,0,Anti-IFNAR1 clinical mAb QX006N Fab bound to human IFNAR1 SD3 (228-329; SD1/SD2 disordered)
+3SE3,IFNAR1,X-RAY DIFFRACTION,4.0,2011-08-31,21854986,6.5,"H58Y, E59N, Q62S",3,P17181; P48551; Q86UP4,1,44,Human IFNalpha2b (high-affinity H58Y/E59N/Q62S)-IFNAR1-IFNAR2 ternary complex with covalent IFNAR1 NAG 410
+4QXG,IFNAR1,X-RAY DIFFRACTION,2.3,2015-02-25,25606664,6.5,None reported,2,,0,0,Apo anti-IFNAR1 Fab (H/L only; no IFNAR1 chain present — audited strictly as apo control)
+6Y97,CD20,ELECTRON MICROSCOPY,4.33,2020-08-26,32792392,N/A (cryo-EM),None reported,4,P11836,0,0,Type II anti-CD20 obinutuzumab Fab bound to full-length human CD20 homodimer (2:1 CD20:Fab stoichiometry)
+6VJA,CD20,ELECTRON MICROSCOPY,3.3,2020-02-26,32079680,N/A (cryo-EM),None reported,6,P11836,0,2,Type I anti-CD20 rituximab Fab bound to full-length human CD20 homodimer (2:2 CD20:Fab stoichiometry)
+3ODI,Calcineurin/CypA,X-RAY DIFFRACTION,2.2,2011-02-16,21245533,6.5,None reported,20,A8K220,0,10,Human Cyclophilin A bound to Voclosporin trans-isomer E-ISA247 (10 ASU copies)
+3ODL,Calcineurin/CypA,X-RAY DIFFRACTION,2.31,2011-02-16,21245533,6.5,None reported,20,A8K220,0,10,Human Cyclophilin A bound to Voclosporin cis-isomer Z-ISA247 (10 ASU copies)

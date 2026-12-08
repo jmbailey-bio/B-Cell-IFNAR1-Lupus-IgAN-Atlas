@@ -1,0 +1,1472 @@
+{
+  "ordered_all": [
+    {
+      "num": 1,
+      "ref_type": "pubmed",
+      "key": "pmid:21296403",
+      "pmid": "21296403",
+      "authors": "Navarra SV, Guzm\u00e1n RM, Gallacher AE, Hall S, Levy RA, Jimenez RE, et al",
+      "n_authors": 18,
+      "title": "Efficacy and safety of belimumab in patients with active systemic lupus erythematosus: a randomised, placebo-controlled, phase 3 trial",
+      "journal": "Lancet",
+      "year": "2011",
+      "doi": "10.1016/S0140-6736(10)61354-2",
+      "errata_pmids": [],
+      "publication_types": [
+        "Clinical Trial, Phase III",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Navarra SV, Guzm\u00e1n RM, Gallacher AE, Hall S, Levy RA, Jimenez RE, et al. Efficacy and safety of belimumab in patients with active systemic lupus erythematosus: a randomised, placebo-controlled, phase 3 trial. *Lancet*. 2011;377(9767):721-31. doi:10.1016/S0140-6736(10)61354-2. PMID:21296403."
+    },
+    {
+      "num": 2,
+      "ref_type": "pubmed",
+      "key": "pmid:32937045",
+      "pmid": "32937045",
+      "authors": "Furie R, Rovin BH, Houssiau F, Malvar A, Teng YKO, Contreras G, et al",
+      "n_authors": 17,
+      "title": "Two-Year, Randomized, Controlled Trial of Belimumab in Lupus Nephritis",
+      "journal": "N Engl J Med",
+      "year": "2020",
+      "doi": "10.1056/NEJMoa2001180",
+      "errata_pmids": [],
+      "publication_types": [
+        "Clinical Trial, Phase III",
+        "Comparative Study",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Furie R, Rovin BH, Houssiau F, Malvar A, Teng YKO, Contreras G, et al. Two-Year, Randomized, Controlled Trial of Belimumab in Lupus Nephritis. *N Engl J Med*. 2020;383(12):1117-1128. doi:10.1056/NEJMoa2001180. PMID:32937045."
+    },
+    {
+      "num": 3,
+      "ref_type": "pubmed",
+      "key": "pmid:31851795",
+      "pmid": "31851795",
+      "authors": "Morand EF, Furie R, Tanaka Y, Bruce IN, Askanase AD, Richez C, et al",
+      "n_authors": 12,
+      "title": "Trial of Anifrolumab in Active Systemic Lupus Erythematosus",
+      "journal": "N Engl J Med",
+      "year": "2020",
+      "doi": "10.1056/NEJMoa1912196",
+      "errata_pmids": [],
+      "publication_types": [
+        "Clinical Trial, Phase III",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Morand EF, Furie R, Tanaka Y, Bruce IN, Askanase AD, Richez C, et al. Trial of Anifrolumab in Active Systemic Lupus Erythematosus. *N Engl J Med*. 2020;382(3):211-221. doi:10.1056/NEJMoa1912196. PMID:31851795."
+    },
+    {
+      "num": 4,
+      "ref_type": "pubmed",
+      "key": "pmid:33971155",
+      "pmid": "33971155",
+      "authors": "Rovin BH, Teng YKO, Ginzler EM, Arriens C, Caster DJ, Romero-Diaz J, et al",
+      "n_authors": 14,
+      "title": "Efficacy and safety of voclosporin versus placebo for lupus nephritis (AURORA 1): a double-blind, randomised, multicentre, placebo-controlled, phase 3 trial",
+      "journal": "Lancet",
+      "year": "2021",
+      "doi": "10.1016/S0140-6736(21)00578-X",
+      "errata_pmids": [
+        "34062140"
+      ],
+      "publication_types": [
+        "Clinical Trial, Phase III",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial"
+      ],
+      "formatted": "Rovin BH, Teng YKO, Ginzler EM, Arriens C, Caster DJ, Romero-Diaz J, et al. Efficacy and safety of voclosporin versus placebo for lupus nephritis (AURORA 1): a double-blind, randomised, multicentre, placebo-controlled, phase 3 trial. *Lancet*. 2021;397(10289):2070-2080. doi:10.1016/S0140-6736(21)00578-X. PMID:33971155. [Erratum in PMID: 34062140]."
+    },
+    {
+      "num": 5,
+      "ref_type": "pubmed",
+      "key": "pmid:39927615",
+      "pmid": "39927615",
+      "authors": "Furie RA, Rovin BH, Garg JP, Santiago MB, Aroca-Mart\u00ednez G, Zuta Santill\u00e1n AE, et al",
+      "n_authors": 24,
+      "title": "Efficacy and Safety of Obinutuzumab in Active Lupus Nephritis",
+      "journal": "N Engl J Med",
+      "year": "2025",
+      "doi": "10.1056/NEJMoa2410965",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
+      ],
+      "formatted": "Furie RA, Rovin BH, Garg JP, Santiago MB, Aroca-Mart\u00ednez G, Zuta Santill\u00e1n AE, et al. Efficacy and Safety of Obinutuzumab in Active Lupus Nephritis. *N Engl J Med*. 2025;392(15):1471-1483. doi:10.1056/NEJMoa2410965. PMID:39927615."
+    },
+    {
+      "num": 6,
+      "ref_type": "pubmed",
+      "key": "pmid:41789864",
+      "pmid": "41789864",
+      "authors": "Furie RA, Dall'Era M, Vital EM, Garg JP, Irazoque Palazuelos F, Zuta Santill\u00e1n AE, et al",
+      "n_authors": 26,
+      "title": "Efficacy and Safety of Obinutuzumab in Active Systemic Lupus Erythematosus",
+      "journal": "N Engl J Med",
+      "year": "2026",
+      "doi": "10.1056/NEJMoa2516150",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Clinical Trial, Phase III"
+      ],
+      "formatted": "Furie RA, Dall'Era M, Vital EM, Garg JP, Irazoque Palazuelos F, Zuta Santill\u00e1n AE, et al. Efficacy and Safety of Obinutuzumab in Active Systemic Lupus Erythematosus. *N Engl J Med*. 2026;395(3):243-254. doi:10.1056/NEJMoa2516150. PMID:41789864."
+    },
+    {
+      "num": 7,
+      "ref_type": "pubmed",
+      "key": "pmid:37931634",
+      "pmid": "37931634",
+      "authors": "Rovin BH, Barratt J, Heerspink HJL, Alpers CE, Bieler S, Chae DW, et al",
+      "n_authors": 33,
+      "title": "Efficacy and safety of sparsentan versus irbesartan in patients with IgA nephropathy (PROTECT): 2-year results from a randomised, active-controlled, phase 3 trial",
+      "journal": "Lancet",
+      "year": "2023",
+      "doi": "10.1016/S0140-6736(23)02302-4",
+      "errata_pmids": [],
+      "publication_types": [
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Rovin BH, Barratt J, Heerspink HJL, Alpers CE, Bieler S, Chae DW, et al. Efficacy and safety of sparsentan versus irbesartan in patients with IgA nephropathy (PROTECT): 2-year results from a randomised, active-controlled, phase 3 trial. *Lancet*. 2023;402(10417):2077-2090. doi:10.1016/S0140-6736(23)02302-4. PMID:37931634."
+    },
+    {
+      "num": 8,
+      "ref_type": "pubmed",
+      "key": "pmid:41910396",
+      "pmid": "41910396",
+      "authors": "Barratt J, Eren N, Kashihara N, Maes B, Rizk DV, Rovin B, et al",
+      "n_authors": 30,
+      "title": "Iptacopan in IgA Nephropathy - Final 24-Month Data",
+      "journal": "N Engl J Med",
+      "year": "2026",
+      "doi": "10.1056/NEJMoa2600743",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
+      ],
+      "formatted": "Barratt J, Eren N, Kashihara N, Maes B, Rizk DV, Rovin B, et al. Iptacopan in IgA Nephropathy - Final 24-Month Data. *N Engl J Med*. 2026;395(5):465-477. doi:10.1056/NEJMoa2600743. PMID:41910396."
+    },
+    {
+      "num": 9,
+      "ref_type": "pubmed",
+      "key": "pmid:39460694",
+      "pmid": "39460694",
+      "authors": "Heerspink HJL, Jardine M, Kohan DE, Lafayette RA, Levin A, Liew A, et al",
+      "n_authors": 13,
+      "title": "Atrasentan in Patients with IgA Nephropathy",
+      "journal": "N Engl J Med",
+      "year": "2025",
+      "doi": "10.1056/NEJMoa2409415",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
+      ],
+      "formatted": "Heerspink HJL, Jardine M, Kohan DE, Lafayette RA, Levin A, Liew A, et al. Atrasentan in Patients with IgA Nephropathy. *N Engl J Med*. 2025;392(6):544-554. doi:10.1056/NEJMoa2409415. PMID:39460694."
+    },
+    {
+      "num": 10,
+      "ref_type": "pubmed",
+      "key": "pmid:41211929",
+      "pmid": "41211929",
+      "authors": "Perkovic V, Trimarchi H, Tesar V, Lafayette R, Wong MG, Barratt J, et al",
+      "n_authors": 25,
+      "title": "Sibeprenlimab in IgA Nephropathy - Interim Analysis of a Phase 3 Trial",
+      "journal": "N Engl J Med",
+      "year": "2026",
+      "doi": "10.1056/NEJMoa2512133",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
+      ],
+      "formatted": "Perkovic V, Trimarchi H, Tesar V, Lafayette R, Wong MG, Barratt J, et al. Sibeprenlimab in IgA Nephropathy - Interim Analysis of a Phase 3 Trial. *N Engl J Med*. 2026;394(7):635-646. doi:10.1056/NEJMoa2512133. PMID:41211929."
+    },
+    {
+      "num": 11,
+      "ref_type": "pubmed",
+      "key": "pmid:42911185",
+      "pmid": "42911185",
+      "authors": "Rizk DV, Barratt J, Suzuki Y, Zhang H, Wong MG, Liew A, et al",
+      "n_authors": 26,
+      "title": "Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis",
+      "journal": "N Engl J Med",
+      "year": "2026",
+      "doi": "10.1056/NEJMoa2609127",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "formatted": "Rizk DV, Barratt J, Suzuki Y, Zhang H, Wong MG, Liew A, et al. Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis. *N Engl J Med*. 2026. doi:10.1056/NEJMoa2609127. PMID:42911185."
+    },
+    {
+      "num": 12,
+      "ref_type": "pubmed",
+      "key": "pmid:41196369",
+      "pmid": "41196369",
+      "authors": "Lafayette R, Barbour SJ, Brenner RM, Campbell KN, Doan T, Eren N, et al",
+      "n_authors": 22,
+      "title": "A Phase 3 Trial of Atacicept in Patients with IgA Nephropathy",
+      "journal": "N Engl J Med",
+      "year": "2026",
+      "doi": "10.1056/NEJMoa2510198",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Clinical Trial, Phase III"
+      ],
+      "formatted": "Lafayette R, Barbour SJ, Brenner RM, Campbell KN, Doan T, Eren N, et al. A Phase 3 Trial of Atacicept in Patients with IgA Nephropathy. *N Engl J Med*. 2026;394(7):647-657. doi:10.1056/NEJMoa2510198. PMID:41196369."
+    },
+    {
+      "num": 13,
+      "ref_type": "pubmed",
+      "key": "pmid:42911181",
+      "pmid": "42911181",
+      "authors": "Barratt J, Brenner RM, Barbour SJ, Campbell KN, Doan T, Eren N, et al",
+      "n_authors": 25,
+      "title": "Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis",
+      "journal": "N Engl J Med",
+      "year": "2026",
+      "doi": "10.1056/NEJMoa2610103",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "formatted": "Barratt J, Brenner RM, Barbour SJ, Campbell KN, Doan T, Eren N, et al. Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis. *N Engl J Med*. 2026. doi:10.1056/NEJMoa2610103. PMID:42911181."
+    },
+    {
+      "num": 14,
+      "ref_type": "pubmed",
+      "key": "pmid:42912669",
+      "pmid": "42912669",
+      "authors": "Barratt J, Zhang H, Han SH, Suzuki Y, Tumlin J, Chacko B, et al",
+      "n_authors": 19,
+      "title": "Interim Analysis of a Phase 3 Trial of Povetacicept in IgA Nephropathy",
+      "journal": "N Engl J Med",
+      "year": "2026",
+      "doi": "10.1056/NEJMoa2608682",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
+      ],
+      "formatted": "Barratt J, Zhang H, Han SH, Suzuki Y, Tumlin J, Chacko B, et al. Interim Analysis of a Phase 3 Trial of Povetacicept in IgA Nephropathy. *N Engl J Med*. 2026;395(18):1830-1840. doi:10.1056/NEJMoa2608682. PMID:42912669."
+    },
+    {
+      "num": 15,
+      "ref_type": "pubmed",
+      "key": "pmid:41136221",
+      "pmid": "41136221",
+      "authors": "Witte T, Fernandez-Ruiz R, Abramova N, Weinelt D, Moreau F, Klopp-Schulze L, et al",
+      "n_authors": 9,
+      "title": "Enpatoran, a first-in-class, selective, orally administered toll-like receptor 7/8 inhibitor, in systemic and cutaneous lupus erythematosus: results from a randomised, placebo-controlled phase Ib study",
+      "journal": "Lupus Sci Med",
+      "year": "2025",
+      "doi": "10.1136/lupus-2025-001705",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase I",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Witte T, Fernandez-Ruiz R, Abramova N, Weinelt D, Moreau F, Klopp-Schulze L, et al. Enpatoran, a first-in-class, selective, orally administered toll-like receptor 7/8 inhibitor, in systemic and cutaneous lupus erythematosus: results from a randomised, placebo-controlled phase Ib study. *Lupus Sci Med*. 2025;12(2). doi:10.1136/lupus-2025-001705. PMID:41136221."
+    },
+    {
+      "num": 16,
+      "ref_type": "pubmed",
+      "key": "pmid:42107375",
+      "pmid": "42107375",
+      "authors": "Morand EF, Werth VP, Wenzel J, Furie R, Dall'Era M, Sanchez-Guerrero J, et al",
+      "n_authors": 13,
+      "title": "Efficacy and safety of enpatoran, a Toll-like receptor 7/8 inhibitor, in patients with skin manifestations of cutaneous lupus erythematosus or systemic lupus erythematosus: findings from Cohort A of a multicentre, international, double-blind, placebo-controlled, dose-finding phase 2 trial",
+      "journal": "Lancet Rheumatol",
+      "year": "2026",
+      "doi": "10.1016/S2665-9913(25)00337-6",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase II"
+      ],
+      "formatted": "Morand EF, Werth VP, Wenzel J, Furie R, Dall'Era M, Sanchez-Guerrero J, et al. Efficacy and safety of enpatoran, a Toll-like receptor 7/8 inhibitor, in patients with skin manifestations of cutaneous lupus erythematosus or systemic lupus erythematosus: findings from Cohort A of a multicentre, international, double-blind, placebo-controlled, dose-finding phase 2 trial. *Lancet Rheumatol*. 2026;8(7):e513-e527. doi:10.1016/S2665-9913(25)00337-6. PMID:42107375."
+    },
+    {
+      "num": 17,
+      "ref_type": "pubmed",
+      "key": "pmid:39541094",
+      "pmid": "39541094",
+      "authors": "Stone JH, Khosroshahi A, Zhang W, Della Torre E, Okazaki K, Tanaka Y, et al",
+      "n_authors": 25,
+      "title": "Inebilizumab for Treatment of IgG4-Related Disease",
+      "journal": "N Engl J Med",
+      "year": "2025",
+      "doi": "10.1056/NEJMoa2409712",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Clinical Trial, Phase III"
+      ],
+      "formatted": "Stone JH, Khosroshahi A, Zhang W, Della Torre E, Okazaki K, Tanaka Y, et al. Inebilizumab for Treatment of IgG4-Related Disease. *N Engl J Med*. 2025;392(12):1168-1177. doi:10.1056/NEJMoa2409712. PMID:39541094."
+    },
+    {
+      "num": 18,
+      "ref_type": "pubmed",
+      "key": "pmid:40593711",
+      "pmid": "40593711",
+      "authors": "Lim CS, Lee J, Kim JW, Lee JO",
+      "n_authors": 4,
+      "title": "Highly ordered clustering of TNF\u03b1 and BAFF ligand-receptor-intracellular adaptor complexes on a lipid membrane",
+      "journal": "Nat Commun",
+      "year": "2025",
+      "doi": "10.1038/s41467-025-61271-6",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "formatted": "Lim CS, Lee J, Kim JW, Lee JO. Highly ordered clustering of TNF\u03b1 and BAFF ligand-receptor-intracellular adaptor complexes on a lipid membrane. *Nat Commun*. 2025;16(1):5551. doi:10.1038/s41467-025-61271-6. PMID:40593711."
+    },
+    {
+      "num": 19,
+      "ref_type": "pubmed",
+      "key": "pmid:38649079",
+      "pmid": "38649079",
+      "authors": "Chen X, Ke H, Li W, Yin L, Chen W, Chen T, et al",
+      "n_authors": 9,
+      "title": "Structural basis for the recognition of IFNAR1 by the humanized therapeutic monoclonal antibody QX006N for the treatment of systemic lupus erythematosus",
+      "journal": "Int J Biol Macromol",
+      "year": "2024",
+      "doi": "10.1016/j.ijbiomac.2024.131721",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "formatted": "Chen X, Ke H, Li W, Yin L, Chen W, Chen T, et al. Structural basis for the recognition of IFNAR1 by the humanized therapeutic monoclonal antibody QX006N for the treatment of systemic lupus erythematosus. *Int J Biol Macromol*. 2024;268(Pt 2):131721. doi:10.1016/j.ijbiomac.2024.131721. PMID:38649079."
+    },
+    {
+      "num": 20,
+      "ref_type": "pubmed",
+      "key": "pmid:37337107",
+      "pmid": "37337107",
+      "authors": "Kiryluk K, Sanchez-Rodriguez E, Zhou XJ, Zanoni F, Liu L, Mladkova N, et al",
+      "n_authors": 188,
+      "title": "Genome-wide association analyses define pathogenic signaling pathways and prioritize drug targets for IgA nephropathy",
+      "journal": "Nat Genet",
+      "year": "2023",
+      "doi": "10.1038/s41588-023-01422-x",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Kiryluk K, Sanchez-Rodriguez E, Zhou XJ, Zanoni F, Liu L, Mladkova N, et al. Genome-wide association analyses define pathogenic signaling pathways and prioritize drug targets for IgA nephropathy. *Nat Genet*. 2023;55(7):1091-1105. doi:10.1038/s41588-023-01422-x. PMID:37337107."
+    },
+    {
+      "num": 21,
+      "ref_type": "pubmed",
+      "key": "pmid:35477763",
+      "pmid": "35477763",
+      "authors": "Brown GJ, Ca\u00f1ete PF, Wang H, Medhavy A, Bones J, Roco JA, et al",
+      "n_authors": 44,
+      "title": "TLR7 gain-of-function genetic variation causes human lupus",
+      "journal": "Nature",
+      "year": "2022",
+      "doi": "10.1038/s41586-022-04642-z",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "formatted": "Brown GJ, Ca\u00f1ete PF, Wang H, Medhavy A, Bones J, Roco JA, et al. TLR7 gain-of-function genetic variation causes human lupus. *Nature*. 2022;605(7909):349-356. doi:10.1038/s41586-022-04642-z. PMID:35477763."
+    },
+    {
+      "num": 22,
+      "ref_type": "pubmed",
+      "key": "pmid:16007086",
+      "pmid": "16007086",
+      "authors": "Castigli E, Wilson SA, Garibyan L, Rachid R, Bonilla F, Schneider L, et al",
+      "n_authors": 7,
+      "title": "TACI is mutant in common variable immunodeficiency and IgA deficiency",
+      "journal": "Nat Genet",
+      "year": "2005",
+      "doi": "10.1038/ng1601",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, P.H.S."
+      ],
+      "formatted": "Castigli E, Wilson SA, Garibyan L, Rachid R, Bonilla F, Schneider L, et al. TACI is mutant in common variable immunodeficiency and IgA deficiency. *Nat Genet*. 2005;37(8):829-34. doi:10.1038/ng1601. PMID:16007086."
+    },
+    {
+      "num": 23,
+      "ref_type": "pubmed",
+      "key": "pmid:32960813",
+      "pmid": "32960813",
+      "authors": "Bastard P, Manry J, Chen J, Rosain J, Seeleuthner Y, AbuZaitun O, et al",
+      "n_authors": 34,
+      "title": "Herpes simplex encephalitis in a patient with a distinctive form of inherited IFNAR1 deficiency",
+      "journal": "J Clin Invest",
+      "year": "2021",
+      "doi": "10.1172/JCI139980",
+      "errata_pmids": [],
+      "publication_types": [
+        "Case Reports",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "formatted": "Bastard P, Manry J, Chen J, Rosain J, Seeleuthner Y, AbuZaitun O, et al. Herpes simplex encephalitis in a patient with a distinctive form of inherited IFNAR1 deficiency. *J Clin Invest*. 2021;131(1). doi:10.1172/JCI139980. PMID:32960813."
+    },
+    {
+      "num": 24,
+      "ref_type": "pubmed",
+      "key": "pmid:29938934",
+      "pmid": "29938934",
+      "authors": "Toro-Dom\u00ednguez D, Martorell-Marug\u00e1n J, Goldman D, Petri M, Carmona-S\u00e1ez P, Alarc\u00f3n-Riquelme ME",
+      "n_authors": 6,
+      "title": "Stratification of Systemic Lupus Erythematosus Patients Into Three Groups of Disease Activity Progression According to Longitudinal Gene Expression",
+      "journal": "Arthritis Rheumatol",
+      "year": "2018",
+      "doi": "10.1002/art.40653",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Toro-Dom\u00ednguez D, Martorell-Marug\u00e1n J, Goldman D, Petri M, Carmona-S\u00e1ez P, Alarc\u00f3n-Riquelme ME. Stratification of Systemic Lupus Erythematosus Patients Into Three Groups of Disease Activity Progression According to Longitudinal Gene Expression. *Arthritis Rheumatol*. 2018;70(12):2025-2035. doi:10.1002/art.40653. PMID:29938934."
+    },
+    {
+      "num": 25,
+      "ref_type": "pubmed",
+      "key": "pmid:22723521",
+      "pmid": "22723521",
+      "authors": "Berthier CC, Bethunaickan R, Gonzalez-Rivera T, Nair V, Ramanujam M, Zhang W, et al",
+      "n_authors": 12,
+      "title": "Cross-species transcriptional network analysis defines shared inflammatory responses in murine and human lupus nephritis",
+      "journal": "J Immunol",
+      "year": "2012",
+      "doi": "10.4049/jimmunol.1103031",
+      "errata_pmids": [],
+      "publication_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Berthier CC, Bethunaickan R, Gonzalez-Rivera T, Nair V, Ramanujam M, Zhang W, et al. Cross-species transcriptional network analysis defines shared inflammatory responses in murine and human lupus nephritis. *J Immunol*. 2012;189(2):988-1001. doi:10.4049/jimmunol.1103031. PMID:22723521."
+    },
+    {
+      "num": 26,
+      "ref_type": "pubmed",
+      "key": "pmid:29724730",
+      "pmid": "29724730",
+      "authors": "Grayson PC, Eddy S, Taroni JN, Lightfoot YL, Mariani L, Parikh H, et al",
+      "n_authors": 15,
+      "title": "Metabolic pathways and immunometabolism in rare kidney diseases",
+      "journal": "Ann Rheum Dis",
+      "year": "2018",
+      "doi": "10.1136/annrheumdis-2017-212935",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, N.I.H., Intramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Grayson PC, Eddy S, Taroni JN, Lightfoot YL, Mariani L, Parikh H, et al. Metabolic pathways and immunometabolism in rare kidney diseases. *Ann Rheum Dis*. 2018;77(8):1226-1233. doi:10.1136/annrheumdis-2017-212935. PMID:29724730."
+    },
+    {
+      "num": 27,
+      "ref_type": "pubmed",
+      "key": "pmid:28646076",
+      "pmid": "28646076",
+      "authors": "Liu P, Lass\u00e9n E, Nair V, Berthier CC, Suguro M, Sihlbom C, et al",
+      "n_authors": 12,
+      "title": "Transcriptomic and Proteomic Profiling Provides Insight into Mesangial Cell Function in IgA Nephropathy",
+      "journal": "J Am Soc Nephrol",
+      "year": "2017",
+      "doi": "10.1681/ASN.2016101103",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "formatted": "Liu P, Lass\u00e9n E, Nair V, Berthier CC, Suguro M, Sihlbom C, et al. Transcriptomic and Proteomic Profiling Provides Insight into Mesangial Cell Function in IgA Nephropathy. *J Am Soc Nephrol*. 2017;28(10):2961-2972. doi:10.1681/ASN.2016101103. PMID:28646076."
+    },
+    {
+      "num": 28,
+      "ref_type": "pubmed",
+      "key": "pmid:29572471",
+      "pmid": "29572471",
+      "authors": "Shin W, Lee HT, Lim H, Lee SH, Son JY, Lee JU, et al",
+      "n_authors": 11,
+      "title": "BAFF-neutralizing interaction of belimumab related to its therapeutic efficacy for treating systemic lupus erythematosus",
+      "journal": "Nat Commun",
+      "year": "2018",
+      "doi": "10.1038/s41467-018-03620-2",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Shin W, Lee HT, Lim H, Lee SH, Son JY, Lee JU, et al. BAFF-neutralizing interaction of belimumab related to its therapeutic efficacy for treating systemic lupus erythematosus. *Nat Commun*. 2018;9(1):1200. doi:10.1038/s41467-018-03620-2. PMID:29572471."
+    },
+    {
+      "num": 29,
+      "ref_type": "pubmed",
+      "key": "pmid:25953898",
+      "pmid": "25953898",
+      "authors": "Schuepbach-Mallepell S, Das D, Willen L, Vigolo M, Tardivel A, Lebon L, et al",
+      "n_authors": 16,
+      "title": "Stoichiometry of Heteromeric BAFF and APRIL Cytokines Dictates Their Receptor Binding and Signaling Properties",
+      "journal": "J Biol Chem",
+      "year": "2015",
+      "doi": "10.1074/jbc.M115.661405",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Schuepbach-Mallepell S, Das D, Willen L, Vigolo M, Tardivel A, Lebon L, et al. Stoichiometry of Heteromeric BAFF and APRIL Cytokines Dictates Their Receptor Binding and Signaling Properties. *J Biol Chem*. 2015;290(26):16330-42. doi:10.1074/jbc.M115.661405. PMID:25953898."
+    },
+    {
+      "num": 30,
+      "ref_type": "pubmed",
+      "key": "pmid:15542592",
+      "pmid": "15542592",
+      "authors": "Hymowitz SG, Patel DR, Wallweber HJ, Runyon S, Yan M, Yin J, et al",
+      "n_authors": 12,
+      "title": "Structures of APRIL-receptor complexes: like BCMA, TACI employs only a single cysteine-rich domain for high affinity ligand binding",
+      "journal": "J Biol Chem",
+      "year": "2005",
+      "doi": "10.1074/jbc.M411714200",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "formatted": "Hymowitz SG, Patel DR, Wallweber HJ, Runyon S, Yan M, Yin J, et al. Structures of APRIL-receptor complexes: like BCMA, TACI employs only a single cysteine-rich domain for high affinity ligand binding. *J Biol Chem*. 2005;280(8):7218-27. doi:10.1074/jbc.M411714200. PMID:15542592."
+    },
+    {
+      "num": 31,
+      "ref_type": "pubmed",
+      "key": "pmid:21854986",
+      "pmid": "21854986",
+      "authors": "Thomas C, Moraga I, Levin D, Krutzik PO, Podoplelova Y, Trejo A, et al",
+      "n_authors": 14,
+      "title": "Structural linkage between ligand discrimination and receptor activation by type I interferons",
+      "journal": "Cell",
+      "year": "2011",
+      "doi": "10.1016/j.cell.2011.06.048",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Thomas C, Moraga I, Levin D, Krutzik PO, Podoplelova Y, Trejo A, et al. Structural linkage between ligand discrimination and receptor activation by type I interferons. *Cell*. 2011;146(4):621-32. doi:10.1016/j.cell.2011.06.048. PMID:21854986."
+    },
+    {
+      "num": 32,
+      "ref_type": "pubmed",
+      "key": "pmid:25606664",
+      "pmid": "25606664",
+      "authors": "Peng L, Oganesyan V, Wu H, Dall'Acqua WF, Damschroder MM",
+      "n_authors": 5,
+      "title": "Molecular basis for antagonistic activity of anifrolumab, an anti-interferon-\u03b1 receptor 1 antibody",
+      "journal": "MAbs",
+      "year": "2015",
+      "doi": "10.1080/19420862.2015.1007810",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Peng L, Oganesyan V, Wu H, Dall'Acqua WF, Damschroder MM. Molecular basis for antagonistic activity of anifrolumab, an anti-interferon-\u03b1 receptor 1 antibody. *MAbs*. 2015;7(2):428-39. doi:10.1080/19420862.2015.1007810. PMID:25606664."
+    },
+    {
+      "num": 33,
+      "ref_type": "pubmed",
+      "key": "pmid:32792392",
+      "pmid": "32792392",
+      "authors": "Kumar A, Planchais C, Fronzes R, Mouquet H, Reyes N",
+      "n_authors": 5,
+      "title": "Binding mechanisms of therapeutic antibodies to human CD20",
+      "journal": "Science",
+      "year": "2020",
+      "doi": "10.1126/science.abb8008",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Kumar A, Planchais C, Fronzes R, Mouquet H, Reyes N. Binding mechanisms of therapeutic antibodies to human CD20. *Science*. 2020;369(6505):793-799. doi:10.1126/science.abb8008. PMID:32792392."
+    },
+    {
+      "num": 34,
+      "ref_type": "pubmed",
+      "key": "pmid:32079680",
+      "pmid": "32079680",
+      "authors": "Roug\u00e9 L, Chiang N, Steffek M, Kugel C, Croll TI, Tam C, et al",
+      "n_authors": 15,
+      "title": "Structure of CD20 in complex with the therapeutic monoclonal antibody rituximab",
+      "journal": "Science",
+      "year": "2020",
+      "doi": "10.1126/science.aaz9356",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Roug\u00e9 L, Chiang N, Steffek M, Kugel C, Croll TI, Tam C, et al. Structure of CD20 in complex with the therapeutic monoclonal antibody rituximab. *Science*. 2020;367(6483):1224-1230. doi:10.1126/science.aaz9356. PMID:32079680."
+    },
+    {
+      "num": 35,
+      "ref_type": "pubmed",
+      "key": "pmid:21245533",
+      "pmid": "21245533",
+      "authors": "Kuglstatter A, Mueller F, Kusznir E, Gsell B, Stihle M, Thoma R, et al",
+      "n_authors": 10,
+      "title": "Structural basis for the cyclophilin A binding affinity and immunosuppressive potency of E-ISA247 (voclosporin)",
+      "journal": "Acta Crystallogr D Biol Crystallogr",
+      "year": "2011",
+      "doi": "10.1107/S0907444910051905",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "formatted": "Kuglstatter A, Mueller F, Kusznir E, Gsell B, Stihle M, Thoma R, et al. Structural basis for the cyclophilin A binding affinity and immunosuppressive potency of E-ISA247 (voclosporin). *Acta Crystallogr D Biol Crystallogr*. 2011;67(Pt 2):119-23. doi:10.1107/S0907444910051905. PMID:21245533."
+    },
+    {
+      "num": 36,
+      "ref_type": "zenodo",
+      "key": "zenodo:24915213",
+      "zenodo_id": 24915213,
+      "doi": "10.5281/zenodo.24915213",
+      "year": "2026",
+      "title": "Proximal vs. Terminal Complement Convertase Therapeutics: 2026 Cryo-EM Structural Forensics (9TE1/9TE7/11MG/9U62), Multi-Cohort Autoimmune Genomics, Indication-Stratified FAERS/DDI Safety, and Oral Factor B Analog Design",
+      "formatted": "Bailey JM. Proximal vs. Terminal Complement Convertase Therapeutics: 2026 Cryo-EM Structural Forensics (9TE1/9TE7/11MG/9U62), Multi-Cohort Autoimmune Genomics, Indication-Stratified FAERS/DDI Safety, and Oral Factor B Analog Design. *Zenodo*. 2026. doi:10.5281/zenodo.24915213."
+    },
+    {
+      "num": 37,
+      "ref_type": "zenodo",
+      "key": "zenodo:24919554",
+      "zenodo_id": 24919554,
+      "doi": "10.5281/zenodo.24919554",
+      "year": "2026",
+      "title": "Allosteric TYK2 JH2 vs. Selective Catalytic JAK1/JAK3 Inhibition in Autoimmune Dermatology: 2026 Povorcitinib Crystal Forensics (10PI/8S9A/6NZP/4OLI), Human Skin Multi-Cohort Genomics, Indication-Stratified FAERS/DDI Safety, and Exit-Vector Analog Design",
+      "formatted": "Bailey JM. Allosteric TYK2 JH2 vs. Selective Catalytic JAK1/JAK3 Inhibition in Autoimmune Dermatology: 2026 Povorcitinib Crystal Forensics (10PI/8S9A/6NZP/4OLI), Human Skin Multi-Cohort Genomics, Indication-Stratified FAERS/DDI Safety, and Exit-Vector Analog Design. *Zenodo*. 2026. doi:10.5281/zenodo.24919554."
+    },
+    {
+      "num": 38,
+      "ref_type": "zenodo",
+      "key": "zenodo:24925603",
+      "zenodo_id": 24925603,
+      "doi": "10.5281/zenodo.24925603",
+      "year": "2026",
+      "title": "Covalent and Non-Sulfonylurea Allosteric NLRP3 Inhibition vs. Downstream IL-1/Colchicine Therapy: 2026 Cryo-EM Forensics (9Q8V/9IHN/9Z03/8EJ4/7ALV/8RI2), Autoinflammatory Multi-Cohort Genomics, Indication-Stratified FAERS/DDI Safety, and CNS-vs-Peripheral Exit-Vector Design",
+      "formatted": "Bailey JM. Covalent and Non-Sulfonylurea Allosteric NLRP3 Inhibition vs. Downstream IL-1/Colchicine Therapy: 2026 Cryo-EM Forensics (9Q8V/9IHN/9Z03/8EJ4/7ALV/8RI2), Autoinflammatory Multi-Cohort Genomics, Indication-Stratified FAERS/DDI Safety, and CNS-vs-Peripheral Exit-Vector Design. *Zenodo*. 2026. doi:10.5281/zenodo.24925603."
+    },
+    {
+      "num": 39,
+      "ref_type": "zenodo",
+      "key": "zenodo:24935903",
+      "zenodo_id": 24935903,
+      "doi": "10.5281/zenodo.24935903",
+      "year": "2026",
+      "title": "Comparative Genetics, Skin Transcriptomics, Structural Epitopes, and Pharmacovigilance of IL-31 and Type 2 Biologics in Chronic Pruritus",
+      "formatted": "Bailey JM. Comparative Genetics, Skin Transcriptomics, Structural Epitopes, and Pharmacovigilance of IL-31 and Type 2 Biologics in Chronic Pruritus. *Zenodo*. 2026. doi:10.5281/zenodo.24935903."
+    },
+    {
+      "num": 40,
+      "ref_type": "zenodo",
+      "key": "zenodo:24943304",
+      "zenodo_id": 24943304,
+      "doi": "10.5281/zenodo.24943304",
+      "year": "2026",
+      "title": "Comparative Structural Epitopes, Genetics, Blood Transcriptomics, and Pharmacovigilance of FcRn Antagonists in Myasthenia Gravis",
+      "formatted": "Bailey JM. Comparative Structural Epitopes, Genetics, Blood Transcriptomics, and Pharmacovigilance of FcRn Antagonists in Myasthenia Gravis. *Zenodo*. 2026. doi:10.5281/zenodo.24943304."
+    },
+    {
+      "num": 41,
+      "ref_type": "zenodo",
+      "key": "zenodo:24947204",
+      "zenodo_id": 24947204,
+      "doi": "10.5281/zenodo.24947204",
+      "year": "2026",
+      "title": "Selective IL-23p19, Shared IL-12/23p40, and Oral IL-23R Blockade in Inflammatory Bowel Disease and Psoriasis",
+      "formatted": "Bailey JM. Selective IL-23p19, Shared IL-12/23p40, and Oral IL-23R Blockade in Inflammatory Bowel Disease and Psoriasis. *Zenodo*. 2026. doi:10.5281/zenodo.24947204."
+    }
+  ],
+  "pubmed": [
+    {
+      "num": 1,
+      "ref_type": "pubmed",
+      "key": "pmid:21296403",
+      "pmid": "21296403",
+      "authors": "Navarra SV, Guzm\u00e1n RM, Gallacher AE, Hall S, Levy RA, Jimenez RE, et al",
+      "n_authors": 18,
+      "title": "Efficacy and safety of belimumab in patients with active systemic lupus erythematosus: a randomised, placebo-controlled, phase 3 trial",
+      "journal": "Lancet",
+      "year": "2011",
+      "doi": "10.1016/S0140-6736(10)61354-2",
+      "errata_pmids": [],
+      "publication_types": [
+        "Clinical Trial, Phase III",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Navarra SV, Guzm\u00e1n RM, Gallacher AE, Hall S, Levy RA, Jimenez RE, et al. Efficacy and safety of belimumab in patients with active systemic lupus erythematosus: a randomised, placebo-controlled, phase 3 trial. *Lancet*. 2011;377(9767):721-31. doi:10.1016/S0140-6736(10)61354-2. PMID:21296403."
+    },
+    {
+      "num": 2,
+      "ref_type": "pubmed",
+      "key": "pmid:32937045",
+      "pmid": "32937045",
+      "authors": "Furie R, Rovin BH, Houssiau F, Malvar A, Teng YKO, Contreras G, et al",
+      "n_authors": 17,
+      "title": "Two-Year, Randomized, Controlled Trial of Belimumab in Lupus Nephritis",
+      "journal": "N Engl J Med",
+      "year": "2020",
+      "doi": "10.1056/NEJMoa2001180",
+      "errata_pmids": [],
+      "publication_types": [
+        "Clinical Trial, Phase III",
+        "Comparative Study",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Furie R, Rovin BH, Houssiau F, Malvar A, Teng YKO, Contreras G, et al. Two-Year, Randomized, Controlled Trial of Belimumab in Lupus Nephritis. *N Engl J Med*. 2020;383(12):1117-1128. doi:10.1056/NEJMoa2001180. PMID:32937045."
+    },
+    {
+      "num": 3,
+      "ref_type": "pubmed",
+      "key": "pmid:31851795",
+      "pmid": "31851795",
+      "authors": "Morand EF, Furie R, Tanaka Y, Bruce IN, Askanase AD, Richez C, et al",
+      "n_authors": 12,
+      "title": "Trial of Anifrolumab in Active Systemic Lupus Erythematosus",
+      "journal": "N Engl J Med",
+      "year": "2020",
+      "doi": "10.1056/NEJMoa1912196",
+      "errata_pmids": [],
+      "publication_types": [
+        "Clinical Trial, Phase III",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Morand EF, Furie R, Tanaka Y, Bruce IN, Askanase AD, Richez C, et al. Trial of Anifrolumab in Active Systemic Lupus Erythematosus. *N Engl J Med*. 2020;382(3):211-221. doi:10.1056/NEJMoa1912196. PMID:31851795."
+    },
+    {
+      "num": 4,
+      "ref_type": "pubmed",
+      "key": "pmid:33971155",
+      "pmid": "33971155",
+      "authors": "Rovin BH, Teng YKO, Ginzler EM, Arriens C, Caster DJ, Romero-Diaz J, et al",
+      "n_authors": 14,
+      "title": "Efficacy and safety of voclosporin versus placebo for lupus nephritis (AURORA 1): a double-blind, randomised, multicentre, placebo-controlled, phase 3 trial",
+      "journal": "Lancet",
+      "year": "2021",
+      "doi": "10.1016/S0140-6736(21)00578-X",
+      "errata_pmids": [
+        "34062140"
+      ],
+      "publication_types": [
+        "Clinical Trial, Phase III",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial"
+      ],
+      "formatted": "Rovin BH, Teng YKO, Ginzler EM, Arriens C, Caster DJ, Romero-Diaz J, et al. Efficacy and safety of voclosporin versus placebo for lupus nephritis (AURORA 1): a double-blind, randomised, multicentre, placebo-controlled, phase 3 trial. *Lancet*. 2021;397(10289):2070-2080. doi:10.1016/S0140-6736(21)00578-X. PMID:33971155. [Erratum in PMID: 34062140]."
+    },
+    {
+      "num": 5,
+      "ref_type": "pubmed",
+      "key": "pmid:39927615",
+      "pmid": "39927615",
+      "authors": "Furie RA, Rovin BH, Garg JP, Santiago MB, Aroca-Mart\u00ednez G, Zuta Santill\u00e1n AE, et al",
+      "n_authors": 24,
+      "title": "Efficacy and Safety of Obinutuzumab in Active Lupus Nephritis",
+      "journal": "N Engl J Med",
+      "year": "2025",
+      "doi": "10.1056/NEJMoa2410965",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
+      ],
+      "formatted": "Furie RA, Rovin BH, Garg JP, Santiago MB, Aroca-Mart\u00ednez G, Zuta Santill\u00e1n AE, et al. Efficacy and Safety of Obinutuzumab in Active Lupus Nephritis. *N Engl J Med*. 2025;392(15):1471-1483. doi:10.1056/NEJMoa2410965. PMID:39927615."
+    },
+    {
+      "num": 6,
+      "ref_type": "pubmed",
+      "key": "pmid:41789864",
+      "pmid": "41789864",
+      "authors": "Furie RA, Dall'Era M, Vital EM, Garg JP, Irazoque Palazuelos F, Zuta Santill\u00e1n AE, et al",
+      "n_authors": 26,
+      "title": "Efficacy and Safety of Obinutuzumab in Active Systemic Lupus Erythematosus",
+      "journal": "N Engl J Med",
+      "year": "2026",
+      "doi": "10.1056/NEJMoa2516150",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Clinical Trial, Phase III"
+      ],
+      "formatted": "Furie RA, Dall'Era M, Vital EM, Garg JP, Irazoque Palazuelos F, Zuta Santill\u00e1n AE, et al. Efficacy and Safety of Obinutuzumab in Active Systemic Lupus Erythematosus. *N Engl J Med*. 2026;395(3):243-254. doi:10.1056/NEJMoa2516150. PMID:41789864."
+    },
+    {
+      "num": 7,
+      "ref_type": "pubmed",
+      "key": "pmid:37931634",
+      "pmid": "37931634",
+      "authors": "Rovin BH, Barratt J, Heerspink HJL, Alpers CE, Bieler S, Chae DW, et al",
+      "n_authors": 33,
+      "title": "Efficacy and safety of sparsentan versus irbesartan in patients with IgA nephropathy (PROTECT): 2-year results from a randomised, active-controlled, phase 3 trial",
+      "journal": "Lancet",
+      "year": "2023",
+      "doi": "10.1016/S0140-6736(23)02302-4",
+      "errata_pmids": [],
+      "publication_types": [
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Rovin BH, Barratt J, Heerspink HJL, Alpers CE, Bieler S, Chae DW, et al. Efficacy and safety of sparsentan versus irbesartan in patients with IgA nephropathy (PROTECT): 2-year results from a randomised, active-controlled, phase 3 trial. *Lancet*. 2023;402(10417):2077-2090. doi:10.1016/S0140-6736(23)02302-4. PMID:37931634."
+    },
+    {
+      "num": 8,
+      "ref_type": "pubmed",
+      "key": "pmid:41910396",
+      "pmid": "41910396",
+      "authors": "Barratt J, Eren N, Kashihara N, Maes B, Rizk DV, Rovin B, et al",
+      "n_authors": 30,
+      "title": "Iptacopan in IgA Nephropathy - Final 24-Month Data",
+      "journal": "N Engl J Med",
+      "year": "2026",
+      "doi": "10.1056/NEJMoa2600743",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
+      ],
+      "formatted": "Barratt J, Eren N, Kashihara N, Maes B, Rizk DV, Rovin B, et al. Iptacopan in IgA Nephropathy - Final 24-Month Data. *N Engl J Med*. 2026;395(5):465-477. doi:10.1056/NEJMoa2600743. PMID:41910396."
+    },
+    {
+      "num": 9,
+      "ref_type": "pubmed",
+      "key": "pmid:39460694",
+      "pmid": "39460694",
+      "authors": "Heerspink HJL, Jardine M, Kohan DE, Lafayette RA, Levin A, Liew A, et al",
+      "n_authors": 13,
+      "title": "Atrasentan in Patients with IgA Nephropathy",
+      "journal": "N Engl J Med",
+      "year": "2025",
+      "doi": "10.1056/NEJMoa2409415",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
+      ],
+      "formatted": "Heerspink HJL, Jardine M, Kohan DE, Lafayette RA, Levin A, Liew A, et al. Atrasentan in Patients with IgA Nephropathy. *N Engl J Med*. 2025;392(6):544-554. doi:10.1056/NEJMoa2409415. PMID:39460694."
+    },
+    {
+      "num": 10,
+      "ref_type": "pubmed",
+      "key": "pmid:41211929",
+      "pmid": "41211929",
+      "authors": "Perkovic V, Trimarchi H, Tesar V, Lafayette R, Wong MG, Barratt J, et al",
+      "n_authors": 25,
+      "title": "Sibeprenlimab in IgA Nephropathy - Interim Analysis of a Phase 3 Trial",
+      "journal": "N Engl J Med",
+      "year": "2026",
+      "doi": "10.1056/NEJMoa2512133",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
+      ],
+      "formatted": "Perkovic V, Trimarchi H, Tesar V, Lafayette R, Wong MG, Barratt J, et al. Sibeprenlimab in IgA Nephropathy - Interim Analysis of a Phase 3 Trial. *N Engl J Med*. 2026;394(7):635-646. doi:10.1056/NEJMoa2512133. PMID:41211929."
+    },
+    {
+      "num": 11,
+      "ref_type": "pubmed",
+      "key": "pmid:42911185",
+      "pmid": "42911185",
+      "authors": "Rizk DV, Barratt J, Suzuki Y, Zhang H, Wong MG, Liew A, et al",
+      "n_authors": 26,
+      "title": "Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis",
+      "journal": "N Engl J Med",
+      "year": "2026",
+      "doi": "10.1056/NEJMoa2609127",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "formatted": "Rizk DV, Barratt J, Suzuki Y, Zhang H, Wong MG, Liew A, et al. Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis. *N Engl J Med*. 2026. doi:10.1056/NEJMoa2609127. PMID:42911185."
+    },
+    {
+      "num": 12,
+      "ref_type": "pubmed",
+      "key": "pmid:41196369",
+      "pmid": "41196369",
+      "authors": "Lafayette R, Barbour SJ, Brenner RM, Campbell KN, Doan T, Eren N, et al",
+      "n_authors": 22,
+      "title": "A Phase 3 Trial of Atacicept in Patients with IgA Nephropathy",
+      "journal": "N Engl J Med",
+      "year": "2026",
+      "doi": "10.1056/NEJMoa2510198",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Clinical Trial, Phase III"
+      ],
+      "formatted": "Lafayette R, Barbour SJ, Brenner RM, Campbell KN, Doan T, Eren N, et al. A Phase 3 Trial of Atacicept in Patients with IgA Nephropathy. *N Engl J Med*. 2026;394(7):647-657. doi:10.1056/NEJMoa2510198. PMID:41196369."
+    },
+    {
+      "num": 13,
+      "ref_type": "pubmed",
+      "key": "pmid:42911181",
+      "pmid": "42911181",
+      "authors": "Barratt J, Brenner RM, Barbour SJ, Campbell KN, Doan T, Eren N, et al",
+      "n_authors": 25,
+      "title": "Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis",
+      "journal": "N Engl J Med",
+      "year": "2026",
+      "doi": "10.1056/NEJMoa2610103",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "formatted": "Barratt J, Brenner RM, Barbour SJ, Campbell KN, Doan T, Eren N, et al. Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis. *N Engl J Med*. 2026. doi:10.1056/NEJMoa2610103. PMID:42911181."
+    },
+    {
+      "num": 14,
+      "ref_type": "pubmed",
+      "key": "pmid:42912669",
+      "pmid": "42912669",
+      "authors": "Barratt J, Zhang H, Han SH, Suzuki Y, Tumlin J, Chacko B, et al",
+      "n_authors": 19,
+      "title": "Interim Analysis of a Phase 3 Trial of Povetacicept in IgA Nephropathy",
+      "journal": "N Engl J Med",
+      "year": "2026",
+      "doi": "10.1056/NEJMoa2608682",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
+      ],
+      "formatted": "Barratt J, Zhang H, Han SH, Suzuki Y, Tumlin J, Chacko B, et al. Interim Analysis of a Phase 3 Trial of Povetacicept in IgA Nephropathy. *N Engl J Med*. 2026;395(18):1830-1840. doi:10.1056/NEJMoa2608682. PMID:42912669."
+    },
+    {
+      "num": 15,
+      "ref_type": "pubmed",
+      "key": "pmid:41136221",
+      "pmid": "41136221",
+      "authors": "Witte T, Fernandez-Ruiz R, Abramova N, Weinelt D, Moreau F, Klopp-Schulze L, et al",
+      "n_authors": 9,
+      "title": "Enpatoran, a first-in-class, selective, orally administered toll-like receptor 7/8 inhibitor, in systemic and cutaneous lupus erythematosus: results from a randomised, placebo-controlled phase Ib study",
+      "journal": "Lupus Sci Med",
+      "year": "2025",
+      "doi": "10.1136/lupus-2025-001705",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase I",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Witte T, Fernandez-Ruiz R, Abramova N, Weinelt D, Moreau F, Klopp-Schulze L, et al. Enpatoran, a first-in-class, selective, orally administered toll-like receptor 7/8 inhibitor, in systemic and cutaneous lupus erythematosus: results from a randomised, placebo-controlled phase Ib study. *Lupus Sci Med*. 2025;12(2). doi:10.1136/lupus-2025-001705. PMID:41136221."
+    },
+    {
+      "num": 16,
+      "ref_type": "pubmed",
+      "key": "pmid:42107375",
+      "pmid": "42107375",
+      "authors": "Morand EF, Werth VP, Wenzel J, Furie R, Dall'Era M, Sanchez-Guerrero J, et al",
+      "n_authors": 13,
+      "title": "Efficacy and safety of enpatoran, a Toll-like receptor 7/8 inhibitor, in patients with skin manifestations of cutaneous lupus erythematosus or systemic lupus erythematosus: findings from Cohort A of a multicentre, international, double-blind, placebo-controlled, dose-finding phase 2 trial",
+      "journal": "Lancet Rheumatol",
+      "year": "2026",
+      "doi": "10.1016/S2665-9913(25)00337-6",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase II"
+      ],
+      "formatted": "Morand EF, Werth VP, Wenzel J, Furie R, Dall'Era M, Sanchez-Guerrero J, et al. Efficacy and safety of enpatoran, a Toll-like receptor 7/8 inhibitor, in patients with skin manifestations of cutaneous lupus erythematosus or systemic lupus erythematosus: findings from Cohort A of a multicentre, international, double-blind, placebo-controlled, dose-finding phase 2 trial. *Lancet Rheumatol*. 2026;8(7):e513-e527. doi:10.1016/S2665-9913(25)00337-6. PMID:42107375."
+    },
+    {
+      "num": 17,
+      "ref_type": "pubmed",
+      "key": "pmid:39541094",
+      "pmid": "39541094",
+      "authors": "Stone JH, Khosroshahi A, Zhang W, Della Torre E, Okazaki K, Tanaka Y, et al",
+      "n_authors": 25,
+      "title": "Inebilizumab for Treatment of IgG4-Related Disease",
+      "journal": "N Engl J Med",
+      "year": "2025",
+      "doi": "10.1056/NEJMoa2409712",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Clinical Trial, Phase III"
+      ],
+      "formatted": "Stone JH, Khosroshahi A, Zhang W, Della Torre E, Okazaki K, Tanaka Y, et al. Inebilizumab for Treatment of IgG4-Related Disease. *N Engl J Med*. 2025;392(12):1168-1177. doi:10.1056/NEJMoa2409712. PMID:39541094."
+    },
+    {
+      "num": 18,
+      "ref_type": "pubmed",
+      "key": "pmid:40593711",
+      "pmid": "40593711",
+      "authors": "Lim CS, Lee J, Kim JW, Lee JO",
+      "n_authors": 4,
+      "title": "Highly ordered clustering of TNF\u03b1 and BAFF ligand-receptor-intracellular adaptor complexes on a lipid membrane",
+      "journal": "Nat Commun",
+      "year": "2025",
+      "doi": "10.1038/s41467-025-61271-6",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "formatted": "Lim CS, Lee J, Kim JW, Lee JO. Highly ordered clustering of TNF\u03b1 and BAFF ligand-receptor-intracellular adaptor complexes on a lipid membrane. *Nat Commun*. 2025;16(1):5551. doi:10.1038/s41467-025-61271-6. PMID:40593711."
+    },
+    {
+      "num": 19,
+      "ref_type": "pubmed",
+      "key": "pmid:38649079",
+      "pmid": "38649079",
+      "authors": "Chen X, Ke H, Li W, Yin L, Chen W, Chen T, et al",
+      "n_authors": 9,
+      "title": "Structural basis for the recognition of IFNAR1 by the humanized therapeutic monoclonal antibody QX006N for the treatment of systemic lupus erythematosus",
+      "journal": "Int J Biol Macromol",
+      "year": "2024",
+      "doi": "10.1016/j.ijbiomac.2024.131721",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "formatted": "Chen X, Ke H, Li W, Yin L, Chen W, Chen T, et al. Structural basis for the recognition of IFNAR1 by the humanized therapeutic monoclonal antibody QX006N for the treatment of systemic lupus erythematosus. *Int J Biol Macromol*. 2024;268(Pt 2):131721. doi:10.1016/j.ijbiomac.2024.131721. PMID:38649079."
+    },
+    {
+      "num": 20,
+      "ref_type": "pubmed",
+      "key": "pmid:37337107",
+      "pmid": "37337107",
+      "authors": "Kiryluk K, Sanchez-Rodriguez E, Zhou XJ, Zanoni F, Liu L, Mladkova N, et al",
+      "n_authors": 188,
+      "title": "Genome-wide association analyses define pathogenic signaling pathways and prioritize drug targets for IgA nephropathy",
+      "journal": "Nat Genet",
+      "year": "2023",
+      "doi": "10.1038/s41588-023-01422-x",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Kiryluk K, Sanchez-Rodriguez E, Zhou XJ, Zanoni F, Liu L, Mladkova N, et al. Genome-wide association analyses define pathogenic signaling pathways and prioritize drug targets for IgA nephropathy. *Nat Genet*. 2023;55(7):1091-1105. doi:10.1038/s41588-023-01422-x. PMID:37337107."
+    },
+    {
+      "num": 21,
+      "ref_type": "pubmed",
+      "key": "pmid:35477763",
+      "pmid": "35477763",
+      "authors": "Brown GJ, Ca\u00f1ete PF, Wang H, Medhavy A, Bones J, Roco JA, et al",
+      "n_authors": 44,
+      "title": "TLR7 gain-of-function genetic variation causes human lupus",
+      "journal": "Nature",
+      "year": "2022",
+      "doi": "10.1038/s41586-022-04642-z",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "formatted": "Brown GJ, Ca\u00f1ete PF, Wang H, Medhavy A, Bones J, Roco JA, et al. TLR7 gain-of-function genetic variation causes human lupus. *Nature*. 2022;605(7909):349-356. doi:10.1038/s41586-022-04642-z. PMID:35477763."
+    },
+    {
+      "num": 22,
+      "ref_type": "pubmed",
+      "key": "pmid:16007086",
+      "pmid": "16007086",
+      "authors": "Castigli E, Wilson SA, Garibyan L, Rachid R, Bonilla F, Schneider L, et al",
+      "n_authors": 7,
+      "title": "TACI is mutant in common variable immunodeficiency and IgA deficiency",
+      "journal": "Nat Genet",
+      "year": "2005",
+      "doi": "10.1038/ng1601",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, P.H.S."
+      ],
+      "formatted": "Castigli E, Wilson SA, Garibyan L, Rachid R, Bonilla F, Schneider L, et al. TACI is mutant in common variable immunodeficiency and IgA deficiency. *Nat Genet*. 2005;37(8):829-34. doi:10.1038/ng1601. PMID:16007086."
+    },
+    {
+      "num": 23,
+      "ref_type": "pubmed",
+      "key": "pmid:32960813",
+      "pmid": "32960813",
+      "authors": "Bastard P, Manry J, Chen J, Rosain J, Seeleuthner Y, AbuZaitun O, et al",
+      "n_authors": 34,
+      "title": "Herpes simplex encephalitis in a patient with a distinctive form of inherited IFNAR1 deficiency",
+      "journal": "J Clin Invest",
+      "year": "2021",
+      "doi": "10.1172/JCI139980",
+      "errata_pmids": [],
+      "publication_types": [
+        "Case Reports",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "formatted": "Bastard P, Manry J, Chen J, Rosain J, Seeleuthner Y, AbuZaitun O, et al. Herpes simplex encephalitis in a patient with a distinctive form of inherited IFNAR1 deficiency. *J Clin Invest*. 2021;131(1). doi:10.1172/JCI139980. PMID:32960813."
+    },
+    {
+      "num": 24,
+      "ref_type": "pubmed",
+      "key": "pmid:29938934",
+      "pmid": "29938934",
+      "authors": "Toro-Dom\u00ednguez D, Martorell-Marug\u00e1n J, Goldman D, Petri M, Carmona-S\u00e1ez P, Alarc\u00f3n-Riquelme ME",
+      "n_authors": 6,
+      "title": "Stratification of Systemic Lupus Erythematosus Patients Into Three Groups of Disease Activity Progression According to Longitudinal Gene Expression",
+      "journal": "Arthritis Rheumatol",
+      "year": "2018",
+      "doi": "10.1002/art.40653",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Toro-Dom\u00ednguez D, Martorell-Marug\u00e1n J, Goldman D, Petri M, Carmona-S\u00e1ez P, Alarc\u00f3n-Riquelme ME. Stratification of Systemic Lupus Erythematosus Patients Into Three Groups of Disease Activity Progression According to Longitudinal Gene Expression. *Arthritis Rheumatol*. 2018;70(12):2025-2035. doi:10.1002/art.40653. PMID:29938934."
+    },
+    {
+      "num": 25,
+      "ref_type": "pubmed",
+      "key": "pmid:22723521",
+      "pmid": "22723521",
+      "authors": "Berthier CC, Bethunaickan R, Gonzalez-Rivera T, Nair V, Ramanujam M, Zhang W, et al",
+      "n_authors": 12,
+      "title": "Cross-species transcriptional network analysis defines shared inflammatory responses in murine and human lupus nephritis",
+      "journal": "J Immunol",
+      "year": "2012",
+      "doi": "10.4049/jimmunol.1103031",
+      "errata_pmids": [],
+      "publication_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Berthier CC, Bethunaickan R, Gonzalez-Rivera T, Nair V, Ramanujam M, Zhang W, et al. Cross-species transcriptional network analysis defines shared inflammatory responses in murine and human lupus nephritis. *J Immunol*. 2012;189(2):988-1001. doi:10.4049/jimmunol.1103031. PMID:22723521."
+    },
+    {
+      "num": 26,
+      "ref_type": "pubmed",
+      "key": "pmid:29724730",
+      "pmid": "29724730",
+      "authors": "Grayson PC, Eddy S, Taroni JN, Lightfoot YL, Mariani L, Parikh H, et al",
+      "n_authors": 15,
+      "title": "Metabolic pathways and immunometabolism in rare kidney diseases",
+      "journal": "Ann Rheum Dis",
+      "year": "2018",
+      "doi": "10.1136/annrheumdis-2017-212935",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, N.I.H., Intramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Grayson PC, Eddy S, Taroni JN, Lightfoot YL, Mariani L, Parikh H, et al. Metabolic pathways and immunometabolism in rare kidney diseases. *Ann Rheum Dis*. 2018;77(8):1226-1233. doi:10.1136/annrheumdis-2017-212935. PMID:29724730."
+    },
+    {
+      "num": 27,
+      "ref_type": "pubmed",
+      "key": "pmid:28646076",
+      "pmid": "28646076",
+      "authors": "Liu P, Lass\u00e9n E, Nair V, Berthier CC, Suguro M, Sihlbom C, et al",
+      "n_authors": 12,
+      "title": "Transcriptomic and Proteomic Profiling Provides Insight into Mesangial Cell Function in IgA Nephropathy",
+      "journal": "J Am Soc Nephrol",
+      "year": "2017",
+      "doi": "10.1681/ASN.2016101103",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "formatted": "Liu P, Lass\u00e9n E, Nair V, Berthier CC, Suguro M, Sihlbom C, et al. Transcriptomic and Proteomic Profiling Provides Insight into Mesangial Cell Function in IgA Nephropathy. *J Am Soc Nephrol*. 2017;28(10):2961-2972. doi:10.1681/ASN.2016101103. PMID:28646076."
+    },
+    {
+      "num": 28,
+      "ref_type": "pubmed",
+      "key": "pmid:29572471",
+      "pmid": "29572471",
+      "authors": "Shin W, Lee HT, Lim H, Lee SH, Son JY, Lee JU, et al",
+      "n_authors": 11,
+      "title": "BAFF-neutralizing interaction of belimumab related to its therapeutic efficacy for treating systemic lupus erythematosus",
+      "journal": "Nat Commun",
+      "year": "2018",
+      "doi": "10.1038/s41467-018-03620-2",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Shin W, Lee HT, Lim H, Lee SH, Son JY, Lee JU, et al. BAFF-neutralizing interaction of belimumab related to its therapeutic efficacy for treating systemic lupus erythematosus. *Nat Commun*. 2018;9(1):1200. doi:10.1038/s41467-018-03620-2. PMID:29572471."
+    },
+    {
+      "num": 29,
+      "ref_type": "pubmed",
+      "key": "pmid:25953898",
+      "pmid": "25953898",
+      "authors": "Schuepbach-Mallepell S, Das D, Willen L, Vigolo M, Tardivel A, Lebon L, et al",
+      "n_authors": 16,
+      "title": "Stoichiometry of Heteromeric BAFF and APRIL Cytokines Dictates Their Receptor Binding and Signaling Properties",
+      "journal": "J Biol Chem",
+      "year": "2015",
+      "doi": "10.1074/jbc.M115.661405",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Schuepbach-Mallepell S, Das D, Willen L, Vigolo M, Tardivel A, Lebon L, et al. Stoichiometry of Heteromeric BAFF and APRIL Cytokines Dictates Their Receptor Binding and Signaling Properties. *J Biol Chem*. 2015;290(26):16330-42. doi:10.1074/jbc.M115.661405. PMID:25953898."
+    },
+    {
+      "num": 30,
+      "ref_type": "pubmed",
+      "key": "pmid:15542592",
+      "pmid": "15542592",
+      "authors": "Hymowitz SG, Patel DR, Wallweber HJ, Runyon S, Yan M, Yin J, et al",
+      "n_authors": 12,
+      "title": "Structures of APRIL-receptor complexes: like BCMA, TACI employs only a single cysteine-rich domain for high affinity ligand binding",
+      "journal": "J Biol Chem",
+      "year": "2005",
+      "doi": "10.1074/jbc.M411714200",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "formatted": "Hymowitz SG, Patel DR, Wallweber HJ, Runyon S, Yan M, Yin J, et al. Structures of APRIL-receptor complexes: like BCMA, TACI employs only a single cysteine-rich domain for high affinity ligand binding. *J Biol Chem*. 2005;280(8):7218-27. doi:10.1074/jbc.M411714200. PMID:15542592."
+    },
+    {
+      "num": 31,
+      "ref_type": "pubmed",
+      "key": "pmid:21854986",
+      "pmid": "21854986",
+      "authors": "Thomas C, Moraga I, Levin D, Krutzik PO, Podoplelova Y, Trejo A, et al",
+      "n_authors": 14,
+      "title": "Structural linkage between ligand discrimination and receptor activation by type I interferons",
+      "journal": "Cell",
+      "year": "2011",
+      "doi": "10.1016/j.cell.2011.06.048",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Thomas C, Moraga I, Levin D, Krutzik PO, Podoplelova Y, Trejo A, et al. Structural linkage between ligand discrimination and receptor activation by type I interferons. *Cell*. 2011;146(4):621-32. doi:10.1016/j.cell.2011.06.048. PMID:21854986."
+    },
+    {
+      "num": 32,
+      "ref_type": "pubmed",
+      "key": "pmid:25606664",
+      "pmid": "25606664",
+      "authors": "Peng L, Oganesyan V, Wu H, Dall'Acqua WF, Damschroder MM",
+      "n_authors": 5,
+      "title": "Molecular basis for antagonistic activity of anifrolumab, an anti-interferon-\u03b1 receptor 1 antibody",
+      "journal": "MAbs",
+      "year": "2015",
+      "doi": "10.1080/19420862.2015.1007810",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Peng L, Oganesyan V, Wu H, Dall'Acqua WF, Damschroder MM. Molecular basis for antagonistic activity of anifrolumab, an anti-interferon-\u03b1 receptor 1 antibody. *MAbs*. 2015;7(2):428-39. doi:10.1080/19420862.2015.1007810. PMID:25606664."
+    },
+    {
+      "num": 33,
+      "ref_type": "pubmed",
+      "key": "pmid:32792392",
+      "pmid": "32792392",
+      "authors": "Kumar A, Planchais C, Fronzes R, Mouquet H, Reyes N",
+      "n_authors": 5,
+      "title": "Binding mechanisms of therapeutic antibodies to human CD20",
+      "journal": "Science",
+      "year": "2020",
+      "doi": "10.1126/science.abb8008",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Kumar A, Planchais C, Fronzes R, Mouquet H, Reyes N. Binding mechanisms of therapeutic antibodies to human CD20. *Science*. 2020;369(6505):793-799. doi:10.1126/science.abb8008. PMID:32792392."
+    },
+    {
+      "num": 34,
+      "ref_type": "pubmed",
+      "key": "pmid:32079680",
+      "pmid": "32079680",
+      "authors": "Roug\u00e9 L, Chiang N, Steffek M, Kugel C, Croll TI, Tam C, et al",
+      "n_authors": 15,
+      "title": "Structure of CD20 in complex with the therapeutic monoclonal antibody rituximab",
+      "journal": "Science",
+      "year": "2020",
+      "doi": "10.1126/science.aaz9356",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "formatted": "Roug\u00e9 L, Chiang N, Steffek M, Kugel C, Croll TI, Tam C, et al. Structure of CD20 in complex with the therapeutic monoclonal antibody rituximab. *Science*. 2020;367(6483):1224-1230. doi:10.1126/science.aaz9356. PMID:32079680."
+    },
+    {
+      "num": 35,
+      "ref_type": "pubmed",
+      "key": "pmid:21245533",
+      "pmid": "21245533",
+      "authors": "Kuglstatter A, Mueller F, Kusznir E, Gsell B, Stihle M, Thoma R, et al",
+      "n_authors": 10,
+      "title": "Structural basis for the cyclophilin A binding affinity and immunosuppressive potency of E-ISA247 (voclosporin)",
+      "journal": "Acta Crystallogr D Biol Crystallogr",
+      "year": "2011",
+      "doi": "10.1107/S0907444910051905",
+      "errata_pmids": [],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "formatted": "Kuglstatter A, Mueller F, Kusznir E, Gsell B, Stihle M, Thoma R, et al. Structural basis for the cyclophilin A binding affinity and immunosuppressive potency of E-ISA247 (voclosporin). *Acta Crystallogr D Biol Crystallogr*. 2011;67(Pt 2):119-23. doi:10.1107/S0907444910051905. PMID:21245533."
+    }
+  ],
+  "zenodo_lineage": [
+    {
+      "num": 36,
+      "ref_type": "zenodo",
+      "key": "zenodo:24915213",
+      "zenodo_id": 24915213,
+      "doi": "10.5281/zenodo.24915213",
+      "year": "2026",
+      "title": "Proximal vs. Terminal Complement Convertase Therapeutics: 2026 Cryo-EM Structural Forensics (9TE1/9TE7/11MG/9U62), Multi-Cohort Autoimmune Genomics, Indication-Stratified FAERS/DDI Safety, and Oral Factor B Analog Design",
+      "formatted": "Bailey JM. Proximal vs. Terminal Complement Convertase Therapeutics: 2026 Cryo-EM Structural Forensics (9TE1/9TE7/11MG/9U62), Multi-Cohort Autoimmune Genomics, Indication-Stratified FAERS/DDI Safety, and Oral Factor B Analog Design. *Zenodo*. 2026. doi:10.5281/zenodo.24915213."
+    },
+    {
+      "num": 37,
+      "ref_type": "zenodo",
+      "key": "zenodo:24919554",
+      "zenodo_id": 24919554,
+      "doi": "10.5281/zenodo.24919554",
+      "year": "2026",
+      "title": "Allosteric TYK2 JH2 vs. Selective Catalytic JAK1/JAK3 Inhibition in Autoimmune Dermatology: 2026 Povorcitinib Crystal Forensics (10PI/8S9A/6NZP/4OLI), Human Skin Multi-Cohort Genomics, Indication-Stratified FAERS/DDI Safety, and Exit-Vector Analog Design",
+      "formatted": "Bailey JM. Allosteric TYK2 JH2 vs. Selective Catalytic JAK1/JAK3 Inhibition in Autoimmune Dermatology: 2026 Povorcitinib Crystal Forensics (10PI/8S9A/6NZP/4OLI), Human Skin Multi-Cohort Genomics, Indication-Stratified FAERS/DDI Safety, and Exit-Vector Analog Design. *Zenodo*. 2026. doi:10.5281/zenodo.24919554."
+    },
+    {
+      "num": 38,
+      "ref_type": "zenodo",
+      "key": "zenodo:24925603",
+      "zenodo_id": 24925603,
+      "doi": "10.5281/zenodo.24925603",
+      "year": "2026",
+      "title": "Covalent and Non-Sulfonylurea Allosteric NLRP3 Inhibition vs. Downstream IL-1/Colchicine Therapy: 2026 Cryo-EM Forensics (9Q8V/9IHN/9Z03/8EJ4/7ALV/8RI2), Autoinflammatory Multi-Cohort Genomics, Indication-Stratified FAERS/DDI Safety, and CNS-vs-Peripheral Exit-Vector Design",
+      "formatted": "Bailey JM. Covalent and Non-Sulfonylurea Allosteric NLRP3 Inhibition vs. Downstream IL-1/Colchicine Therapy: 2026 Cryo-EM Forensics (9Q8V/9IHN/9Z03/8EJ4/7ALV/8RI2), Autoinflammatory Multi-Cohort Genomics, Indication-Stratified FAERS/DDI Safety, and CNS-vs-Peripheral Exit-Vector Design. *Zenodo*. 2026. doi:10.5281/zenodo.24925603."
+    },
+    {
+      "num": 39,
+      "ref_type": "zenodo",
+      "key": "zenodo:24935903",
+      "zenodo_id": 24935903,
+      "doi": "10.5281/zenodo.24935903",
+      "year": "2026",
+      "title": "Comparative Genetics, Skin Transcriptomics, Structural Epitopes, and Pharmacovigilance of IL-31 and Type 2 Biologics in Chronic Pruritus",
+      "formatted": "Bailey JM. Comparative Genetics, Skin Transcriptomics, Structural Epitopes, and Pharmacovigilance of IL-31 and Type 2 Biologics in Chronic Pruritus. *Zenodo*. 2026. doi:10.5281/zenodo.24935903."
+    },
+    {
+      "num": 40,
+      "ref_type": "zenodo",
+      "key": "zenodo:24943304",
+      "zenodo_id": 24943304,
+      "doi": "10.5281/zenodo.24943304",
+      "year": "2026",
+      "title": "Comparative Structural Epitopes, Genetics, Blood Transcriptomics, and Pharmacovigilance of FcRn Antagonists in Myasthenia Gravis",
+      "formatted": "Bailey JM. Comparative Structural Epitopes, Genetics, Blood Transcriptomics, and Pharmacovigilance of FcRn Antagonists in Myasthenia Gravis. *Zenodo*. 2026. doi:10.5281/zenodo.24943304."
+    },
+    {
+      "num": 41,
+      "ref_type": "zenodo",
+      "key": "zenodo:24947204",
+      "zenodo_id": 24947204,
+      "doi": "10.5281/zenodo.24947204",
+      "year": "2026",
+      "title": "Selective IL-23p19, Shared IL-12/23p40, and Oral IL-23R Blockade in Inflammatory Bowel Disease and Psoriasis",
+      "formatted": "Bailey JM. Selective IL-23p19, Shared IL-12/23p40, and Oral IL-23R Blockade in Inflammatory Bowel Disease and Psoriasis. *Zenodo*. 2026. doi:10.5281/zenodo.24947204."
+    }
+  ]
+}

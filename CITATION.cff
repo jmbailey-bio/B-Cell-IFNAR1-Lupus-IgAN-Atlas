@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, data, or preprint, please cite it as below."
+title: "B-Cell Survival (BAFF/APRIL/CD20), Type I Interferon (IFNAR1), and Calcineurin Blockade in Lupus and IgA Nephropathy"
+type: software
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    affiliation: "Independent Researcher"
+    email: "jacob.michael.bailey@gmail.com"
+doi: "10.5281/zenodo.24959057"
+date-released: "2026-12-07"
+license: "MIT"
+repository-code: "https://github.com/jmbailey-bio/B-Cell-IFNAR1-Lupus-IgAN-Atlas"
+url: "https://jmbailey-bio.github.io/papers/sle-igan-baff-april-ifnar1-cd20.html"
+keywords:
+  - systemic lupus erythematosus
+  - lupus nephritis
+  - IgA nephropathy
+  - BAFF
+  - APRIL
+  - IFNAR1
+  - obinutuzumab
+  - voclosporin
+  - sibeprenlimab
+  - pharmacovigilance
+  - structural biology
