@@ -1020,7 +1020,7 @@ All analysis scripts, live-derived tabular results, publication figures, and aut
     # =========================================================================
     readme_md = f"""# {TITLE}
 
-[![Verified Reproducible](https://github.com/jmbailey-bio/B-Cell-IFNAR1-Lupus-IgAN-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/B-Cell-IFNAR1-Lupus-IgAN-Atlas/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/B-Cell-IFNAR1-Lupus-IgAN-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/B-Cell-IFNAR1-Lupus-IgAN-Atlas/actions/workflows/verify.yml)
 
 **Author:** Jacob M. Bailey (Independent Researcher; ORCID [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))  
 **Date:** {DATE_STR}  

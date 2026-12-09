@@ -2,7 +2,7 @@
 
 Passed internal AI review (2026-12-08). The public PDF differs from the reviewed PDF only by a DOI band on page one.
 
-[![Verified Reproducible](https://github.com/jmbailey-bio/B-Cell-IFNAR1-Lupus-IgAN-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/B-Cell-IFNAR1-Lupus-IgAN-Atlas/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/B-Cell-IFNAR1-Lupus-IgAN-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/B-Cell-IFNAR1-Lupus-IgAN-Atlas/actions/workflows/verify.yml)
 
 **Author:** Jacob M. Bailey (Independent Researcher; ORCID [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))  
 **Date:** 2026-12-07  
@@ -12,7 +12,7 @@ Passed internal AI review (2026-12-08). The public PDF differs from the reviewed
 
 ## Overview
 
-This repository provides a fully reproducible, live-verified six-modality translational atlas comparing B-cell survival cytokine blockade (BAFF, APRIL), Type II vs Type I CD20 depletion, type I interferon receptor (IFNAR1) antagonism, and calcineurin inhibition across systemic lupus erythematosus (SLE), lupus nephritis (LN), and IgA nephropathy (IgAN).
+This repository provides a six-modality translational atlas comparing B-cell survival cytokine blockade (BAFF, APRIL), Type II vs Type I CD20 depletion, type I interferon receptor (IFNAR1) antagonism, and calcineurin inhibition across systemic lupus erythematosus (SLE), lupus nephritis (LN), and IgA nephropathy (IgAN).
 
 ### Key Empirical Findings
 - **Human Genetics & ClinVar (97 single-gene P/LP alleles; 68/68 canonical UniProt verified):** IgAN anchors on *TNFSF13* (APRIL, Open Targets genetic score 0.77) and *TNFRSF13B* (TACI, 0.58), whereas SLE anchors on *TLR7* (0.76); germline loss-of-function variants in *TNFRSF13B* (*n* = 45, including 10 truncating CRD2 alleles), *IFNAR1* (*n* = 26), and *CD19* (*n* = 18) directly anticipate hypogammaglobulinemia and viral susceptibility.
