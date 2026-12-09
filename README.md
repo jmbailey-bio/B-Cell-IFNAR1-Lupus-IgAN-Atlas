@@ -1,5 +1,7 @@
 # B-Cell Survival (BAFF/APRIL/CD20), Type I Interferon (IFNAR1), and Calcineurin Blockade in Lupus and IgA Nephropathy
 
+Passed internal AI review (2026-12-08). The public PDF differs from the reviewed PDF only by a DOI band on page one.
+
 [![Verified Reproducible](https://github.com/jmbailey-bio/B-Cell-IFNAR1-Lupus-IgAN-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/B-Cell-IFNAR1-Lupus-IgAN-Atlas/actions/workflows/verify.yml)
 
 **Author:** Jacob M. Bailey (Independent Researcher; ORCID [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))  
