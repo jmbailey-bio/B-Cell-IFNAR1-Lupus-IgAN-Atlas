@@ -1030,7 +1030,7 @@ All analysis scripts, live-derived tabular results, publication figures, and aut
 
 ## Overview
 
-This repository provides a fully reproducible, live-verified six-modality translational atlas comparing B-cell survival cytokine blockade (BAFF, APRIL), Type II vs Type I CD20 depletion, type I interferon receptor (IFNAR1) antagonism, and calcineurin inhibition across systemic lupus erythematosus (SLE), lupus nephritis (LN), and IgA nephropathy (IgAN).
+This repository provides a six-modality translational atlas comparing B-cell survival cytokine blockade (BAFF, APRIL), Type II vs Type I CD20 depletion, type I interferon receptor (IFNAR1) antagonism, and calcineurin inhibition across systemic lupus erythematosus (SLE), lupus nephritis (LN), and IgA nephropathy (IgAN).
 
 ### Key Empirical Findings
 - **Human Genetics & ClinVar ({n_clinvar_tot} single-gene P/LP alleles; {n_clinvar_mapped}/{n_clinvar_mapped} canonical UniProt verified):** IgAN anchors on *TNFSF13* (APRIL, Open Targets genetic score {rhu(ot_apr_igan['genetic_association_score'], 2)}) and *TNFRSF13B* (TACI, {rhu(ot_taci_igan['genetic_association_score'], 2)}), whereas SLE anchors on *TLR7* ({rhu(ot_tlr7_sle['genetic_association_score'], 2)}); germline loss-of-function variants in *TNFRSF13B* (*n* = {int(cv_counts.get('TNFRSF13B', 0))}, including {taci_crd2_n} truncating CRD2 alleles), *IFNAR1* (*n* = {int(cv_counts.get('IFNAR1', 0))}), and *CD19* (*n* = {int(cv_counts.get('CD19', 0))}) directly anticipate hypogammaglobulinemia and viral susceptibility.
